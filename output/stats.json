@@ -2,13 +2,13 @@
   "tested": 50047,
   "available": 55980,
   "working": 200,
-  "updated_at": "2026-11-29T10:59:36Z",
+  "updated_at": "2026-11-29T19:01:21Z",
   "all_configs": {
-    "tested": 6538,
-    "candidates": 6538,
-    "working": 1896,
-    "written": 1896,
-    "kept_from_previous": 1754,
+    "tested": 6529,
+    "candidates": 6529,
+    "working": 1876,
+    "written": 1876,
+    "kept_from_previous": 1715,
     "telegram_channels": [
       "vlessconfig",
       "ConfigV2rayNG",
@@ -65,16 +65,15 @@
       "v2ray24",
       "filembad",
       "canfingV2rayNG",
-      "v2rayNG_Matsuri",
-      "blackRay"
+      "v2rayNG_Matsuri"
     ]
   },
   "preferred_secure": {
-    "tested": 5498,
-    "candidates": 5498,
-    "working": 885,
+    "tested": 5481,
+    "candidates": 5481,
+    "working": 866,
     "written": 200,
-    "kept_from_previous": 174,
+    "kept_from_previous": 188,
     "preferred_countries": [],
     "telegram_channels": [
       "vlessconfig",
@@ -132,18 +131,17 @@
       "v2ray24",
       "filembad",
       "canfingV2rayNG",
-      "v2rayNG_Matsuri",
-      "blackRay"
+      "v2rayNG_Matsuri"
     ]
   },
   "flclash": {
     "source": "all_configs.txt",
-    "input": 1896,
-    "written": 524,
-    "duplicates": 1357,
-    "unsupported": 15,
+    "input": 1876,
+    "written": 516,
+    "duplicates": 1342,
+    "unsupported": 18,
     "skipped_reasons": {
-      "unsupported transport 'xhttp'": 15
+      "unsupported transport 'xhttp'": 18
     },
     "auto_group": 60,
     "telegram_channels": [
@@ -202,8 +200,7 @@
       "v2ray24",
       "filembad",
       "canfingV2rayNG",
-      "v2rayNG_Matsuri",
-      "blackRay"
+      "v2rayNG_Matsuri"
     ]
   }
 }
