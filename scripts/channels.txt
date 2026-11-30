@@ -5,7 +5,6 @@
 vlessconfig
 ConfigV2rayNG
 orange_vpns
-LonUp_M
 Outline_Vpn
 prrofile_purple
 oneclickvpnkeys
