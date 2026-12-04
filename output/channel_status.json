@@ -1,57 +1,57 @@
 {
-  "checked_at": "2026-12-03T11:59:47Z",
+  "checked_at": "2026-12-04T04:15:52Z",
   "total": 67,
   "working": 55,
   "broken": 12,
   "unchecked": [],
-  "elapsed_seconds": 3.7,
+  "elapsed_seconds": 5.1,
   "channels": [
     {
       "channel": "vlessconfig",
       "ok": true,
-      "links": 12,
-      "posts": 24,
+      "links": 14,
+      "posts": 23,
       "error": ""
     },
     {
       "channel": "ConfigV2rayNG",
       "ok": true,
-      "links": 288,
+      "links": 259,
       "posts": 20,
       "error": ""
     },
     {
       "channel": "orange_vpns",
       "ok": true,
-      "links": 137,
+      "links": 145,
       "posts": 20,
       "error": ""
     },
     {
       "channel": "Outline_Vpn",
       "ok": true,
-      "links": 186,
+      "links": 185,
       "posts": 21,
       "error": ""
     },
     {
       "channel": "prrofile_purple",
       "ok": true,
-      "links": 148,
+      "links": 157,
       "posts": 20,
       "error": ""
     },
     {
       "channel": "oneclickvpnkeys",
       "ok": true,
-      "links": 66,
-      "posts": 12,
+      "links": 38,
+      "posts": 9,
       "error": ""
     },
     {
       "channel": "V2ray_Alpha",
       "ok": true,
-      "links": 96,
+      "links": 93,
       "posts": 20,
       "error": ""
     },
@@ -73,7 +73,7 @@
       "channel": "v2raying",
       "ok": true,
       "links": 42,
-      "posts": 19,
+      "posts": 18,
       "error": ""
     },
     {
@@ -100,8 +100,8 @@
     {
       "channel": "proxy_mtm",
       "ok": true,
-      "links": 29,
-      "posts": 19,
+      "links": 105,
+      "posts": 20,
       "error": ""
     },
     {
@@ -114,8 +114,8 @@
     {
       "channel": "OutlineReleasedKey",
       "ok": true,
-      "links": 42,
-      "posts": 19,
+      "links": 39,
+      "posts": 18,
       "error": ""
     },
     {
@@ -128,8 +128,8 @@
     {
       "channel": "V2RAYROZ",
       "ok": true,
-      "links": 57,
-      "posts": 23,
+      "links": 45,
+      "posts": 24,
       "error": ""
     },
     {
@@ -184,7 +184,7 @@
     {
       "channel": "ELiV2RAY",
       "ok": true,
-      "links": 14,
+      "links": 10,
       "posts": 21,
       "error": ""
     },
@@ -226,15 +226,15 @@
     {
       "channel": "PrivateVPNs",
       "ok": true,
-      "links": 12,
-      "posts": 24,
+      "links": 14,
+      "posts": 23,
       "error": ""
     },
     {
       "channel": "DirectVPN",
       "ok": true,
-      "links": 12,
-      "posts": 24,
+      "links": 14,
+      "posts": 23,
       "error": ""
     },
     {
@@ -311,7 +311,7 @@
       "channel": "Ln2Ray",
       "ok": true,
       "links": 2,
-      "posts": 25,
+      "posts": 26,
       "error": ""
     },
     {
@@ -338,8 +338,8 @@
     {
       "channel": "v2rayng_fast",
       "ok": true,
-      "links": 30,
-      "posts": 20,
+      "links": 12,
+      "posts": 12,
       "error": ""
     },
     {
@@ -359,7 +359,7 @@
     {
       "channel": "ManVPN",
       "ok": true,
-      "links": 18,
+      "links": 20,
       "posts": 20,
       "error": ""
     },
@@ -373,22 +373,22 @@
     {
       "channel": "filembad",
       "ok": true,
-      "links": 88,
+      "links": 50,
       "posts": 20,
       "error": ""
     },
     {
       "channel": "canfingV2rayNG",
       "ok": true,
-      "links": 45,
+      "links": 59,
       "posts": 20,
       "error": ""
     },
     {
       "channel": "v2rayNG_Matsuri",
       "ok": true,
-      "links": 89,
-      "posts": 23,
+      "links": 96,
+      "posts": 22,
       "error": ""
     },
     {
