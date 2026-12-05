@@ -1,10 +1,10 @@
 {
-  "checked_at": "2026-12-05T11:56:16Z",
+  "checked_at": "2026-12-05T13:56:05Z",
   "total": 55,
   "working": 43,
   "broken": 12,
   "unchecked": [],
-  "elapsed_seconds": 3.8,
+  "elapsed_seconds": 3.0,
   "channels": [
     {
       "channel": "vlessconfig",
@@ -37,7 +37,7 @@
     {
       "channel": "V2ray_Alpha",
       "ok": true,
-      "links": 98,
+      "links": 104,
       "posts": 20,
       "error": ""
     },
@@ -93,8 +93,8 @@
     {
       "channel": "OutlineReleasedKey",
       "ok": true,
-      "links": 44,
-      "posts": 19,
+      "links": 42,
+      "posts": 18,
       "error": ""
     },
     {
@@ -254,8 +254,8 @@
     {
       "channel": "v2rayng_fast",
       "ok": true,
-      "links": 20,
-      "posts": 13,
+      "links": 26,
+      "posts": 15,
       "error": ""
     },
     {
@@ -268,7 +268,7 @@
     {
       "channel": "ManVPN",
       "ok": true,
-      "links": 18,
+      "links": 20,
       "posts": 19,
       "error": ""
     },
@@ -282,7 +282,7 @@
     {
       "channel": "filembad",
       "ok": true,
-      "links": 87,
+      "links": 80,
       "posts": 20,
       "error": ""
     },
@@ -296,7 +296,7 @@
     {
       "channel": "v2rayNG_Matsuri",
       "ok": true,
-      "links": 76,
+      "links": 82,
       "posts": 18,
       "error": ""
     },
@@ -332,7 +332,7 @@
       "channel": "shadowproxy66",
       "ok": false,
       "links": 0,
-      "posts": 12,
+      "posts": 11,
       "error": "no config links in the preview"
     },
     {

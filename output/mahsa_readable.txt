@@ -1,157 +1,159 @@
 Mahsa 001 (mci/sub_1.txt): protocol: shadowsocks | server: 185.176.204.18:19999 | transport: tcp | credential: aes-256-gcm:ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 Mahsa 002 (mci/sub_1.txt): unreadable link
-Mahsa 003 (mci/sub_1.txt): protocol: shadowsocks | server: 136.176.66.193:443 | transport: tcp | credential: chacha20-ietf-poly1305:SWBJ2eOCrLJkAAA
-Mahsa 004 (mci/sub_1.txt): protocol: vmess | server: 154.47.19.225:1270 | transport: tcp | security: tls | sni: xmfhlpy.com | credential: 5c040f1d-45db-43bd-8d46-e4950e433735
+Mahsa 003 (mci/sub_1.txt): protocol: shadowsocks | server: 79.127.184.75:19999 | transport: tcp | credential: aes-256-gcm:ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+Mahsa 004 (mci/sub_1.txt): protocol: shadowsocks | server: 82.38.31.46:8080 | transport: tcp | credential: chacha20-poly1305:oZIoA69Q8yhcQV8ka3Pa3A
 Mahsa 005 (mci/sub_1.txt): protocol: shadowsocks | server: 198.244.201.129:19999 | transport: tcp | credential: aes-256-gcm:ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-Mahsa 006 (mci/sub_1.txt): protocol: vmess | server: 154.47.19.225:1270 | transport: tcp | security: tls | sni: xmfhlpy.com | credential: 5c040f1d-45db-43bd-8d46-e4950e433735
-Mahsa 007 (mci/sub_1.txt): protocol: shadowsocks | server: 82.38.31.205:8080 | transport: tcp | credential: chacha20-ietf-poly1305:k1dBOmOB4oqi7Ump37a1bQ
-Mahsa 008 (mci/sub_1.txt): protocol: shadowsocks | server: 149.40.57.134:19999 | transport: tcp | credential: aes-256-gcm:ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-Mahsa 009 (mci/sub_1.txt): unreadable link
-Mahsa 010 (mci/sub_1.txt): unreadable link
-Mahsa 011 (mci/sub_1.txt): protocol: shadowsocks | server: 213.176.92.148:40647 | transport: tcp | credential: aes-256-gcm:DgMywXKqojHXeuXY8hOJaYGPFcjweCIJeD5cdg/cUUY=
-Mahsa 012 (mci/sub_1.txt): protocol: vless | server: 178.172.227.124:14430 | transport: ws | path: /vless | credential: 1af36694-b548-4b18-89a0-bc076eab4ed7
-Mahsa 013 (mci/sub_1.txt): protocol: shadowsocks | server: 184.107.106.77:8388 | transport: tcp | credential: aes-256-gcm:itzvpn@321
-Mahsa 014 (mci/sub_1.txt): protocol: shadowsocks | server: 135.148.42.13:8388 | transport: tcp | credential: aes-256-gcm:itzvpn@321
-Mahsa 015 (mci/sub_1.txt): protocol: vless | server: 77.83.247.149:443 | transport: tcp | security: reality | sni: www.cloudflare.com | credential: 22ddd10f-c3c9-5f31-a315-1b8928b4a38c (flow: xtls-rprx-vision)
-Mahsa 016 (mci/sub_1.txt): protocol: shadowsocks | server: 82.38.31.220:8080 | transport: tcp | credential: chacha20-poly1305:k1dBOmOB4oqi7Ump37a1bQ
-Mahsa 017 (mci/sub_1.txt): unreadable link
-Mahsa 018 (mci/sub_1.txt): protocol: shadowsocks | server: 82.38.31.185:8080 | transport: tcp | credential: chacha20-ietf-poly1305:k1dBOmOB4oqi7Ump37a1bQ
-Mahsa 019 (mci/sub_1.txt): protocol: vless | server: 149.88.106.72:52014 | transport: tcp | security: reality | sni: cloudflare.com | credential: 652c1a22-1b2a-42f0-8b01-16de5ca99da3 (flow: xtls-rprx-vision)
-Mahsa 020 (mci/sub_1.txt): protocol: vmess | server: 38.110.1.246:18000 | transport: tcp | credential: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-Mahsa 021 (mci/sub_1.txt): protocol: vmess | server: 62.93.166.184:1270 | transport: tcp | security: tls | sni: xmfhlpy.com | credential: 5c040f1d-45db-43bd-8d46-e4950e433735
-Mahsa 022 (mci/sub_1.txt): protocol: vmess | server: 38.91.107.49:18000 | transport: tcp | credential: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-Mahsa 023 (mci/sub_1.txt): unreadable link
-Mahsa 024 (mci/sub_1.txt): unreadable link
-Mahsa 025 (mci/sub_1.txt): protocol: vmess | server: 67.220.95.3:18000 | transport: tcp | credential: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+Mahsa 006 (mci/sub_1.txt): protocol: shadowsocks | server: 82.38.31.186:8080 | transport: tcp | credential: chacha20-ietf-poly1305:k1dBOmOB4oqi7Ump37a1bQ
+Mahsa 007 (mci/sub_1.txt): unreadable link
+Mahsa 008 (mci/sub_1.txt): protocol: vless | server: 191.217.215.186:2053 | transport: tcp | security: tls | sni: 191.217.215.186 | credential: fbe22815-0718-4eae-816f-e91c67d15b54 (flow: xtls-rprx-vision)
+Mahsa 009 (mci/sub_1.txt): protocol: vmess | server: 62.93.166.184:1270 | transport: tcp | security: tls | sni: xmfhlpy.com | credential: 5c040f1d-45db-43bd-8d46-e4950e433735
+Mahsa 010 (mci/sub_1.txt): protocol: shadowsocks | server: 184.107.106.78:8388 | transport: tcp | credential: aes-256-gcm:itzvpn@321
+Mahsa 011 (mci/sub_1.txt): protocol: shadowsocks | server: 184.107.106.77:8388 | transport: tcp | credential: aes-256-gcm:itzvpn@321
+Mahsa 012 (mci/sub_1.txt): protocol: vmess | server: 178.105.180.142:4443 | transport: tcp | credential: b99e21ea-def6-4645-ae5b-a304f906f32b
+Mahsa 013 (mci/sub_1.txt): unreadable link
+Mahsa 014 (mci/sub_1.txt): protocol: vmess | server: 38.110.1.246:18000 | transport: raw | credential: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+Mahsa 015 (mci/sub_1.txt): protocol: vmess | server: 154.47.19.225:1270 | transport: tcp | security: tls | sni: xmfhlpy.com | credential: 5c040f1d-45db-43bd-8d46-e4950e433735
+Mahsa 016 (mci/sub_1.txt): protocol: vmess | server: 38.110.1.246:18000 | transport: tcp | credential: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+Mahsa 017 (mci/sub_1.txt): protocol: vless | server: 45.144.112.55:443 | transport: tcp | security: reality | sni: yahoo.com | credential: d65cc14c-f53f-4fe2-b262-97856601319c (flow: xtls-rprx-vision)
+Mahsa 018 (mci/sub_1.txt): unreadable link
+Mahsa 019 (mci/sub_1.txt): protocol: vmess | server: 38.91.107.49:18000 | transport: tcp | credential: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+Mahsa 020 (mci/sub_1.txt): protocol: shadowsocks | server: 82.38.31.178:8080 | transport: tcp | credential: chacha20-poly1305:k1dBOmOB4oqi7Ump37a1bQ
+Mahsa 021 (mci/sub_1.txt): protocol: vmess | server: 169.197.142.22:18000 | transport: tcp | credential: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+Mahsa 022 (mci/sub_1.txt): protocol: vmess | server: 62.93.166.184:1270 | transport: tcp | security: tls | sni: xmfhlpy.com | credential: 5c040f1d-45db-43bd-8d46-e4950e433735
+Mahsa 023 (mci/sub_1.txt): protocol: vless | server: 196.240.125.226:8443 | transport: tcp | security: tls | sni: api-v1-6b0f0c5e.vmagnum.win | credential: f961f022-999a-4ab0-b875-d19c03ad2c1c (flow: xtls-rprx-vision)
+Mahsa 024 (mci/sub_1.txt): protocol: vmess | server: 169.197.142.22:18000 | transport: tcp | credential: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+Mahsa 025 (mci/sub_1.txt): protocol: vless | server: 77.239.124.122:8443 | transport: tcp | security: reality | sni: www.samsung.com | credential: f2af602e-d3e5-4dfe-9821-f779cb704130 (flow: xtls-rprx-vision)
 Mahsa 026 (mci/sub_1.txt): protocol: vmess | server: 62.93.166.184:1270 | transport: tcp | security: tls | sni: xmfhlpy.com | credential: 5c040f1d-45db-43bd-8d46-e4950e433735
-Mahsa 027 (mci/sub_1.txt): protocol: shadowsocks | server: 82.38.31.178:8080 | transport: tcp | credential: chacha20-poly1305:k1dBOmOB4oqi7Ump37a1bQ
-Mahsa 028 (mci/sub_1.txt): protocol: vmess | server: 38.91.107.49:18000 | transport: tcp | credential: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+Mahsa 027 (mci/sub_1.txt): protocol: vmess | server: 169.197.142.22:18000 | transport: tcp | credential: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+Mahsa 028 (mci/sub_1.txt): protocol: vmess | server: 67.220.95.3:18000 | transport: tcp | credential: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
 Mahsa 029 (mci/sub_2.txt): unreadable link
-Mahsa 030 (mci/sub_2.txt): protocol: shadowsocks | server: 18.134.246.224:443 | transport: tcp | credential: 2022-blake3-chacha20-poly1305:Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=
-Mahsa 031 (mci/sub_2.txt): protocol: vless | server: 45.144.112.55:443 | transport: tcp | security: reality | sni: yahoo.com | credential: d65cc14c-f53f-4fe2-b262-97856601319c (flow: xtls-rprx-vision)
-Mahsa 032 (mci/sub_2.txt): protocol: shadowsocks | server: 82.38.31.46:8080 | transport: tcp | credential: chacha20-ietf-poly1305:oZIoA69Q8yhcQV8ka3Pa3A
-Mahsa 033 (mci/sub_2.txt): protocol: shadowsocks | server: 82.38.31.46:8080 | transport: tcp | credential: chacha20-poly1305:oZIoA69Q8yhcQV8ka3Pa3A
-Mahsa 034 (mci/sub_2.txt): protocol: vmess | server: 154.47.19.225:1270 | transport: tcp | security: tls | sni: xmfhlpy.com | credential: 5c040f1d-45db-43bd-8d46-e4950e433735
-Mahsa 035 (mci/sub_2.txt): protocol: shadowsocks | server: 82.38.31.186:8080 | transport: tcp | credential: chacha20-ietf-poly1305:k1dBOmOB4oqi7Ump37a1bQ
-Mahsa 036 (mci/sub_2.txt): unreadable link
-Mahsa 037 (mci/sub_2.txt): protocol: vless | server: 191.217.215.186:2053 | transport: tcp | security: tls | sni: 191.217.215.186 | credential: fbe22815-0718-4eae-816f-e91c67d15b54 (flow: xtls-rprx-vision)
-Mahsa 038 (mci/sub_2.txt): protocol: shadowsocks | server: 156.67.120.205:51628 | transport: tcp | credential: chacha20-ietf-poly1305:29ZZXVa34x7sC48w9FKQ54UKHiJJGTVgKFppBRgviLrVCAYVVyKZdD3obbpjCyk31V5b2G2d7xzqmaPBFdcheCVB9UQ4ZghF
-Mahsa 039 (mci/sub_2.txt): protocol: vmess | server: 154.47.19.225:1270 | transport: tcp | security: tls | sni: xmfhlpy.com | credential: 5c040f1d-45db-43bd-8d46-e4950e433735
-Mahsa 040 (mci/sub_2.txt): unreadable link
-Mahsa 041 (mci/sub_2.txt): unreadable link
-Mahsa 042 (mci/sub_2.txt): protocol: shadowsocks | server: 162.251.62.31:19999 | transport: tcp | credential: aes-256-gcm:ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-Mahsa 043 (mci/sub_2.txt): protocol: vmess | server: 169.197.142.22:18000 | transport: tcp | credential: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-Mahsa 044 (mci/sub_2.txt): protocol: vmess | server: 38.110.1.246:18000 | transport: tcp | credential: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-Mahsa 045 (mci/sub_2.txt): protocol: vmess | server: 38.110.1.246:18000 | transport: tcp | credential: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-Mahsa 046 (mci/sub_2.txt): protocol: vmess | server: 38.110.1.246:18000 | transport: tcp | credential: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-Mahsa 047 (mci/sub_2.txt): protocol: vmess | server: 169.197.142.22:18000 | transport: tcp | credential: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-Mahsa 048 (mci/sub_2.txt): protocol: vmess | server: 38.91.107.49:18000 | transport: tcp | credential: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-Mahsa 049 (mci/sub_2.txt): unreadable link
-Mahsa 050 (mci/sub_2.txt): unreadable link
-Mahsa 051 (mci/sub_2.txt): protocol: vmess | server: 149.88.23.202:18000 | transport: tcp | credential: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-Mahsa 052 (mci/sub_2.txt): protocol: vless | server: 94.228.222.89:443 | transport: tcp | security: reality | sni: key-master-saver.com | credential: 792adb6f-cf3d-0001-92a7-018295ec24e6 (flow: xtls-rprx-vision)
-Mahsa 053 (mci/sub_2.txt): unreadable link
-Mahsa 054 (mci/sub_2.txt): protocol: vmess | server: 154.47.19.225:1270 | transport: tcp | security: tls | sni: xmfhlpy.com | credential: 5c040f1d-45db-43bd-8d46-e4950e433735
-Mahsa 055 (mci/sub_2.txt): protocol: vless | server: 191.217.215.186:2053 | transport: tcp | security: tls | sni: 191.217.215.186 | credential: fbe22815-0718-4eae-816f-e91c67d15b54 (flow: xtls-rprx-vision)
+Mahsa 030 (mci/sub_2.txt): protocol: shadowsocks | server: 136.176.66.193:443 | transport: tcp | credential: chacha20-ietf-poly1305:SWBJ2eOCrLJkAAA
+Mahsa 031 (mci/sub_2.txt): protocol: shadowsocks | server: 178.162.254.38:8388 | transport: tcp | credential: aes-256-gcm:itzvpn@321
+Mahsa 032 (mci/sub_2.txt): protocol: shadowsocks | server: 18.134.246.224:443 | transport: tcp | credential: 2022-blake3-chacha20-poly1305:Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=
+Mahsa 033 (mci/sub_2.txt): protocol: shadowsocks | server: 82.38.31.203:8080 | transport: tcp | credential: chacha20-ietf-poly1305:k1dBOmOB4oqi7Ump37a1bQ
+Mahsa 034 (mci/sub_2.txt): protocol: shadowsocks | server: 198.98.53.130:443 | transport: tcp | credential: chacha20-ietf-poly1305:eDfN7SODQceIOmIAbtJJtK
+Mahsa 035 (mci/sub_2.txt): protocol: shadowsocks | server: 149.40.57.134:19999 | transport: tcp | credential: aes-256-gcm:ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+Mahsa 036 (mci/sub_2.txt): protocol: shadowsocks | server: 82.38.31.217:8080 | transport: tcp | credential: chacha20-ietf-poly1305:k1dBOmOB4oqi7Ump37a1bQ
+Mahsa 037 (mci/sub_2.txt): unreadable link
+Mahsa 038 (mci/sub_2.txt): protocol: vmess | server: 2001:bc8:32d7:1a9::2:18901 | transport: ws | path: /github.com/Alvin9999-newpac/fanqiang | credential: 3a966d20-7b9d-48cc-ba2c-8d38161b6d3a
+Mahsa 039 (mci/sub_2.txt): protocol: vless | server: 178.172.227.124:14430 | transport: ws | path: /vless | credential: 1af36694-b548-4b18-89a0-bc076eab4ed7
+Mahsa 040 (mci/sub_2.txt): protocol: vless | server: 143.246.211.240:443 | transport: xhttp | security: reality | sni: fr.gorobsub.com | credential: 11512726-b692-406f-ab49-7b28f44a8294
+Mahsa 041 (mci/sub_2.txt): protocol: vmess | server: 178.105.180.142:4443 | transport: tcp | credential: b99e21ea-def6-4645-ae5b-a304f906f32b
+Mahsa 042 (mci/sub_2.txt): protocol: vmess | server: 38.91.107.49:18000 | transport: tcp | credential: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+Mahsa 043 (mci/sub_2.txt): unreadable link
+Mahsa 044 (mci/sub_2.txt): unreadable link
+Mahsa 045 (mci/sub_2.txt): protocol: vless | server: 77.83.247.149:443 | transport: tcp | security: reality | sni: www.cloudflare.com | credential: 22ddd10f-c3c9-5f31-a315-1b8928b4a38c (flow: xtls-rprx-vision)
+Mahsa 046 (mci/sub_2.txt): protocol: vmess | server: 38.91.107.49:18000 | transport: tcp | credential: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+Mahsa 047 (mci/sub_2.txt): protocol: vmess | server: 38.91.107.49:18000 | transport: tcp | credential: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+Mahsa 048 (mci/sub_2.txt): protocol: vmess | server: 38.110.1.246:18000 | transport: tcp | credential: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+Mahsa 049 (mci/sub_2.txt): protocol: vmess | server: 38.110.1.246:18000 | transport: tcp | credential: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+Mahsa 050 (mci/sub_2.txt): protocol: vmess | server: 67.220.95.3:18000 | transport: tcp | credential: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+Mahsa 051 (mci/sub_2.txt): unreadable link
+Mahsa 052 (mci/sub_2.txt): protocol: vmess | server: 169.197.142.22:18000 | transport: tcp | credential: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+Mahsa 053 (mci/sub_2.txt): protocol: vmess | server: 38.110.1.246:18000 | transport: tcp | credential: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+Mahsa 054 (mci/sub_2.txt): protocol: vmess | server: 149.88.23.202:18000 | transport: tcp | credential: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+Mahsa 055 (mci/sub_2.txt): protocol: vmess | server: 62.93.166.184:1270 | transport: tcp | security: tls | sni: xmfhlpy.com | credential: 5c040f1d-45db-43bd-8d46-e4950e433735
 Mahsa 056 (mci/sub_3.txt): protocol: vless | server: 216.106.187.170:443 | transport: tcp | security: tls | sni: kuruish.org | credential: 03fcc618-b93d-6796-6aed-8a38c975d581
-Mahsa 057 (mci/sub_3.txt): protocol: shadowsocks | server: 13.135.66.202:443 | transport: tcp | credential: 2022-blake3-chacha20-poly1305:Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=
-Mahsa 058 (mci/sub_3.txt): protocol: shadowsocks | server: 200.102.179.179:8388 | transport: tcp | credential: aes-256-gcm:itzvpn@321
+Mahsa 057 (mci/sub_3.txt): protocol: vless | server: 45.144.112.55:443 | transport: tcp | security: reality | sni: yahoo.com | credential: d65cc14c-f53f-4fe2-b262-97856601319c (flow: xtls-rprx-vision)
+Mahsa 058 (mci/sub_3.txt): protocol: vmess | server: 154.47.19.225:1270 | transport: tcp | security: tls | sni: xmfhlpy.com | credential: 5c040f1d-45db-43bd-8d46-e4950e433735
 Mahsa 059 (mci/sub_3.txt): protocol: vmess | server: 154.47.19.225:1270 | transport: tcp | security: tls | sni: xmfhlpy.com | credential: 5c040f1d-45db-43bd-8d46-e4950e433735
 Mahsa 060 (mci/sub_3.txt): protocol: vmess | server: 154.47.19.225:1270 | transport: tcp | security: tls | sni: xmfhlpy.com | credential: 5c040f1d-45db-43bd-8d46-e4950e433735
-Mahsa 061 (mci/sub_3.txt): protocol: shadowsocks | server: 82.38.31.215:8080 | transport: tcp | credential: chacha20-ietf-poly1305:k1dBOmOB4oqi7Ump37a1bQ
-Mahsa 062 (mci/sub_3.txt): protocol: shadowsocks | server: 198.98.53.130:443 | transport: tcp | credential: chacha20-ietf-poly1305:eDfN7SODQceIOmIAbtJJtK
+Mahsa 061 (mci/sub_3.txt): protocol: shadowsocks | server: 82.38.31.204:8080 | transport: tcp | credential: chacha20-ietf-poly1305:k1dBOmOB4oqi7Ump37a1bQ
+Mahsa 062 (mci/sub_3.txt): protocol: shadowsocks | server: 82.38.31.205:8080 | transport: tcp | credential: chacha20-ietf-poly1305:k1dBOmOB4oqi7Ump37a1bQ
 Mahsa 063 (mci/sub_3.txt): unreadable link
-Mahsa 064 (mci/sub_3.txt): protocol: vless | server: 45.144.112.55:443 | transport: tcp | security: reality | sni: yahoo.com | credential: d65cc14c-f53f-4fe2-b262-97856601319c (flow: xtls-rprx-vision)
-Mahsa 065 (mci/sub_3.txt): protocol: shadowsocks | server: 35.178.6.34:443 | transport: tcp | credential: 2022-blake3-chacha20-poly1305:Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=
-Mahsa 066 (mci/sub_3.txt): protocol: shadowsocks | server: 184.107.106.78:8388 | transport: tcp | credential: aes-256-gcm:itzvpn@321
-Mahsa 067 (mci/sub_3.txt): protocol: vmess | server: 178.105.180.142:4443 | transport: tcp | credential: b99e21ea-def6-4645-ae5b-a304f906f32b
-Mahsa 068 (mci/sub_3.txt): protocol: vless | server: 77.83.247.149:443 | transport: tcp | security: reality | sni: www.cloudflare.com | credential: 22ddd10f-c3c9-5f31-a315-1b8928b4a38c (flow: xtls-rprx-vision)
-Mahsa 069 (mci/sub_3.txt): unreadable link
-Mahsa 070 (mci/sub_3.txt): unreadable link
-Mahsa 071 (mci/sub_3.txt): protocol: vmess | server: 38.91.107.49:18000 | transport: tcp | credential: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-Mahsa 072 (mci/sub_3.txt): unreadable link
-Mahsa 073 (mci/sub_3.txt): protocol: vmess | server: 38.110.1.246:18000 | transport: tcp | credential: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-Mahsa 074 (mci/sub_3.txt): protocol: vmess | server: 38.91.107.49:18000 | transport: tcp | credential: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-Mahsa 075 (mci/sub_3.txt): protocol: vmess | server: 62.93.166.184:1270 | transport: tcp | security: tls | sni: xmfhlpy.com | credential: 5c040f1d-45db-43bd-8d46-e4950e433735
-Mahsa 076 (mci/sub_3.txt): protocol: vless | server: 94.228.222.89:443 | transport: tcp | security: reality | sni: key-master-saver.com | credential: 792adb6f-cf3d-0001-92a7-018295ec24e6 (flow: xtls-rprx-vision)
-Mahsa 077 (mci/sub_3.txt): protocol: vmess | server: 38.91.107.49:18000 | transport: tcp | credential: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-Mahsa 078 (mci/sub_3.txt): protocol: vmess | server: 67.220.95.3:18000 | transport: raw | credential: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+Mahsa 064 (mci/sub_3.txt): protocol: shadowsocks | server: 213.176.92.148:40647 | transport: tcp | credential: aes-256-gcm:DgMywXKqojHXeuXY8hOJaYGPFcjweCIJeD5cdg/cUUY=
+Mahsa 065 (mci/sub_3.txt): protocol: vless | server: 45.144.112.55:443 | transport: tcp | security: reality | sni: yahoo.com | credential: d65cc14c-f53f-4fe2-b262-97856601319c (flow: xtls-rprx-vision)
+Mahsa 066 (mci/sub_3.txt): protocol: shadowsocks | server: 15.204.247.206:4444 | transport: tcp | credential: aes-256-gcm:pKEW8JPByTVTLtM
+Mahsa 067 (mci/sub_3.txt): protocol: vmess | server: 38.110.1.246:18000 | transport: tcp | credential: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+Mahsa 068 (mci/sub_3.txt): unreadable link
+Mahsa 069 (mci/sub_3.txt): protocol: shadowsocks | server: 82.38.31.185:8080 | transport: tcp | credential: chacha20-ietf-poly1305:k1dBOmOB4oqi7Ump37a1bQ
+Mahsa 070 (mci/sub_3.txt): protocol: vmess | server: 38.91.107.49:18000 | transport: raw | credential: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+Mahsa 071 (mci/sub_3.txt): protocol: vmess | server: 154.47.19.225:1270 | transport: tcp | security: tls | sni: xmfhlpy.com | credential: 5c040f1d-45db-43bd-8d46-e4950e433735
+Mahsa 072 (mci/sub_3.txt): protocol: vmess | server: 38.110.1.246:18000 | transport: tcp | credential: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+Mahsa 073 (mci/sub_3.txt): unreadable link
+Mahsa 074 (mci/sub_3.txt): protocol: vless | server: 196.240.125.18:8443 | transport: tcp | security: tls | sni: api-v1-6b0eb825.vmagnum.win | credential: f961f022-999a-4ab0-b875-d19c03ad2c1c (flow: xtls-rprx-vision)
+Mahsa 075 (mci/sub_3.txt): protocol: vmess | server: 169.197.142.22:18000 | transport: tcp | credential: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+Mahsa 076 (mci/sub_3.txt): protocol: shadowsocks | server: 69.10.61.54:18854 | transport: tcp | credential: aes-128-gcm:Ec3+m3PsJxJrUQ7QZ5CLC90NV634egsE
+Mahsa 077 (mci/sub_3.txt): protocol: vmess | server: 62.93.166.184:1270 | transport: tcp | security: tls | sni: xmfhlpy.com | credential: 5c040f1d-45db-43bd-8d46-e4950e433735
+Mahsa 078 (mci/sub_3.txt): protocol: shadowsocks | server: 15.204.233.41:8882 | transport: tcp | credential: aes-256-gcm:kDWvXYZoTBcGkC4
 Mahsa 079 (mci/sub_3.txt): protocol: vmess | server: 154.47.19.225:1270 | transport: tcp | security: tls | sni: xmfhlpy.com | credential: 5c040f1d-45db-43bd-8d46-e4950e433735
-Mahsa 080 (mci/sub_3.txt): protocol: vless | server: ov-germany1.09vpn.com:80 | transport: ws | path: /vless/ | credential: 18535741-e8b3-4b43-9348-785b55936751
-Mahsa 081 (mci/sub_3.txt): protocol: vmess | server: 38.91.107.49:18000 | transport: tcp | credential: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-Mahsa 082 (mci/sub_4.txt): protocol: shadowsocks | server: 208.69.78.133:443 | transport: tcp | credential: chacha20-ietf-poly1305:ncIkubmoDGslAA
-Mahsa 083 (mci/sub_4.txt): protocol: shadowsocks | server: 79.127.184.75:19999 | transport: tcp | credential: aes-256-gcm:ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-Mahsa 084 (mci/sub_4.txt): protocol: shadowsocks | server: 178.162.254.38:8388 | transport: tcp | credential: aes-256-gcm:itzvpn@321
-Mahsa 085 (mci/sub_4.txt): protocol: vmess | server: 154.47.19.225:1270 | transport: tcp | security: tls | sni: xmfhlpy.com | credential: 5c040f1d-45db-43bd-8d46-e4950e433735
-Mahsa 086 (mci/sub_4.txt): protocol: shadowsocks | server: 82.38.31.204:8080 | transport: tcp | credential: chacha20-ietf-poly1305:k1dBOmOB4oqi7Ump37a1bQ
-Mahsa 087 (mci/sub_4.txt): protocol: shadowsocks | server: 82.38.31.203:8080 | transport: tcp | credential: chacha20-ietf-poly1305:k1dBOmOB4oqi7Ump37a1bQ
+Mahsa 080 (mci/sub_3.txt): unreadable link
+Mahsa 081 (mci/sub_3.txt): unreadable link
+Mahsa 082 (mci/sub_3.txt): protocol: vmess | server: 38.91.107.49:18000 | transport: tcp | credential: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+Mahsa 083 (mci/sub_4.txt): protocol: shadowsocks | server: 208.69.78.133:443 | transport: tcp | credential: chacha20-ietf-poly1305:ncIkubmoDGslAA
+Mahsa 084 (mci/sub_4.txt): protocol: shadowsocks | server: 200.102.179.179:8388 | transport: tcp | credential: aes-256-gcm:itzvpn@321
+Mahsa 085 (mci/sub_4.txt): protocol: shadowsocks | server: 82.38.31.46:8080 | transport: tcp | credential: chacha20-ietf-poly1305:oZIoA69Q8yhcQV8ka3Pa3A
+Mahsa 086 (mci/sub_4.txt): protocol: vmess | server: 154.47.19.225:1270 | transport: tcp | security: tls | sni: xmfhlpy.com | credential: 5c040f1d-45db-43bd-8d46-e4950e433735
+Mahsa 087 (mci/sub_4.txt): protocol: vmess | server: 154.47.19.225:1270 | transport: tcp | security: tls | sni: xmfhlpy.com | credential: 5c040f1d-45db-43bd-8d46-e4950e433735
 Mahsa 088 (mci/sub_4.txt): protocol: vless | server: 196.240.125.18:8443 | transport: tcp | security: tls | sni: api-v1-6b0eb825.vmagnum.win | credential: f961f022-999a-4ab0-b875-d19c03ad2c1c (flow: xtls-rprx-vision)
-Mahsa 089 (mci/sub_4.txt): protocol: shadowsocks | server: 82.38.31.217:8080 | transport: tcp | credential: chacha20-ietf-poly1305:k1dBOmOB4oqi7Ump37a1bQ
-Mahsa 090 (mci/sub_4.txt): protocol: vmess | server: 2001:bc8:32d7:1a9::2:18901 | transport: ws | path: /github.com/Alvin9999-newpac/fanqiang | credential: 3a966d20-7b9d-48cc-ba2c-8d38161b6d3a
-Mahsa 091 (mci/sub_4.txt): protocol: vmess | server: 62.93.166.184:1270 | transport: tcp | security: tls | sni: xmfhlpy.com | credential: 5c040f1d-45db-43bd-8d46-e4950e433735
-Mahsa 092 (mci/sub_4.txt): protocol: shadowsocks | server: 82.152.132.211:8044 | transport: tcp | credential: chacha20-ietf-poly1305:iRQmIkswFo5Mf1IcqDHeL3gyB0ZYL49f
-Mahsa 093 (mci/sub_4.txt): protocol: vless | server: 143.246.211.240:443 | transport: xhttp | security: reality | sni: fr.gorobsub.com | credential: 11512726-b692-406f-ab49-7b28f44a8294
-Mahsa 094 (mci/sub_4.txt): protocol: vmess | server: 178.105.180.142:4443 | transport: tcp | credential: b99e21ea-def6-4645-ae5b-a304f906f32b
-Mahsa 095 (mci/sub_4.txt): protocol: shadowsocks | server: 15.204.247.206:4444 | transport: tcp | credential: aes-256-gcm:pKEW8JPByTVTLtM
-Mahsa 096 (mci/sub_4.txt): protocol: shadowsocks | server: 15.204.233.41:8882 | transport: tcp | credential: aes-256-gcm:kDWvXYZoTBcGkC4
-Mahsa 097 (mci/sub_4.txt): protocol: vmess | server: 38.110.1.246:18000 | transport: raw | credential: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-Mahsa 098 (mci/sub_4.txt): protocol: vmess | server: 154.47.19.225:1270 | transport: tcp | security: tls | sni: xmfhlpy.com | credential: 5c040f1d-45db-43bd-8d46-e4950e433735
-Mahsa 099 (mci/sub_4.txt): unreadable link
-Mahsa 100 (mci/sub_4.txt): protocol: vless | server: 196.240.125.226:8443 | transport: tcp | security: tls | sni: api-v1-6b0f0c5e.vmagnum.win | credential: f961f022-999a-4ab0-b875-d19c03ad2c1c (flow: xtls-rprx-vision)
-Mahsa 101 (mci/sub_4.txt): protocol: vmess | server: 38.91.107.49:18000 | transport: tcp | credential: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-Mahsa 102 (mci/sub_4.txt): protocol: vmess | server: 169.197.142.22:18000 | transport: tcp | credential: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-Mahsa 103 (mci/sub_4.txt): protocol: vmess | server: 169.197.142.22:18000 | transport: tcp | credential: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-Mahsa 104 (mci/sub_4.txt): protocol: vless | server: 45.144.112.55:443 | transport: tcp | security: reality | sni: yahoo.com | credential: d65cc14c-f53f-4fe2-b262-97856601319c (flow: xtls-rprx-vision)
-Mahsa 105 (mci/sub_4.txt): unreadable link
-Mahsa 106 (mci/sub_4.txt): protocol: shadowsocks | server: 69.10.61.54:18854 | transport: tcp | credential: aes-128-gcm:Ec3+m3PsJxJrUQ7QZ5CLC90NV634egsE
-Mahsa 107 (mci/sub_4.txt): unreadable link
-Mahsa 108 (mci/sub_4.txt): protocol: vmess | server: 169.197.142.22:18000 | transport: raw | credential: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-Mahsa 109 (mci/sub_4.txt): protocol: vless | server: 196.240.125.18:8443 | transport: tcp | security: tls | sni: api-v1-6b0eb825.vmagnum.win | credential: f961f022-999a-4ab0-b875-d19c03ad2c1c (flow: xtls-rprx-vision)
-Mahsa 110 (mtn/sub_1.txt): protocol: vless | server: 147.45.61.144:443 | transport: tcp | security: reality | sni: s2.frenchymyrsep.click | credential: 04812b68-47ad-48ee-b96d-ab9127679634 (flow: xtls-rprx-vision)
-Mahsa 111 (mtn/sub_1.txt): protocol: vless | server: 91.107.185.86:16893 | transport: tcp | security: reality | sni: play.google.com | credential: 80256d6f-7cd3-4a3a-8df6-2981e52551dc
-Mahsa 112 (mtn/sub_1.txt): protocol: vmess | server: 38.91.107.49:18000 | transport: tcp | credential: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-Mahsa 113 (mtn/sub_1.txt): protocol: vmess | server: 38.91.107.49:18000 | transport: tcp | credential: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-Mahsa 114 (mtn/sub_1.txt): protocol: vless | server: 167.17.70.66:443 | transport: ws | security: tls | sni: fr-free.fastestrelay.com | path: /700gvl | credential: 364D2D52-E61E-4E52-80EC-2BC6BDF15349
-Mahsa 115 (mtn/sub_2.txt): protocol: vless | server: 193.3.189.14:443 | transport: tcp | security: reality | sni: ea3933t.fi1.h1clayd.click | credential: 891f0db1-7a8c-40b5-9c47-39f540e12c64
-Mahsa 116 (mtn/sub_2.txt): protocol: vless | server: 93.123.101.198:443 | transport: tcp | security: reality | sni: de14-r.bankai.party | credential: a346c521-7a7f-452b-9356-a4893feb5982 (flow: xtls-rprx-vision)
-Mahsa 117 (mtn/sub_2.txt): protocol: vless | server: 94.228.222.89:443 | transport: tcp | security: reality | sni: key-master-saver.com | credential: 792adb6f-cf3d-0001-92a7-018295ec24e6 (flow: xtls-rprx-vision)
-Mahsa 118 (mtn/sub_2.txt): protocol: vmess | server: 38.110.1.246:18000 | transport: tcp | credential: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-Mahsa 119 (mtn/sub_2.txt): protocol: vless | server: 164.37.224.246:443 | transport: xhttp | security: reality | sni: fc82dfx.nl8.h1clayd.click | credential: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-Mahsa 120 (mtn/sub_2.txt): protocol: vless | server: 45.144.112.55:443 | transport: tcp | security: reality | sni: yahoo.com | credential: d65cc14c-f53f-4fe2-b262-97856601319c (flow: xtls-rprx-vision)
-Mahsa 121 (mtn/sub_2.txt): protocol: vmess | server: 154.47.19.225:1270 | transport: tcp | security: tls | sni: xmfhlpy.com | credential: 5c040f1d-45db-43bd-8d46-e4950e433735
-Mahsa 122 (mtn/sub_2.txt): protocol: vless | server: 195.206.235.139:443 | transport: xhttp | security: reality | sni: fc82dfx.nl8.h1clayd.click | credential: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-Mahsa 123 (mtn/sub_2.txt): protocol: vless | server: fr-free.fastestrelay.com:443 | transport: ws | security: tls | sni: fr-free.fastestrelay.com | path: /700gvl | credential: 364D2D52-E61E-4E52-80EC-2BC6BDF15349
-Mahsa 124 (mtn/sub_2.txt): protocol: vmess | server: 169.197.142.22:18000 | transport: tcp | credential: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-Mahsa 125 (mtn/sub_2.txt): protocol: vmess | server: 38.110.1.246:18000 | transport: tcp | credential: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-Mahsa 126 (mtn/sub_2.txt): protocol: vless | server: 45.145.56.134:443 | transport: grpc | security: tls | sni: de5.omgcloud.ru | credential: 881ae950-6a86-491e-aa90-7087d243637c
-Mahsa 127 (mtn/sub_2.txt): protocol: vmess | server: 38.91.107.49:18000 | transport: tcp | credential: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-Mahsa 128 (mtn/sub_3.txt): protocol: vless | server: 91.107.185.86:16893 | transport: tcp | security: reality | sni: play.google.com | credential: 80256d6f-7cd3-4a3a-8df6-2981e52551dc
-Mahsa 129 (mtn/sub_3.txt): protocol: vless | server: 9.247.54.228:443 | transport: xhttp | security: reality | sni: fc82dfx.nl8.h1clayd.click | credential: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-Mahsa 130 (mtn/sub_3.txt): protocol: vless | server: 94.228.222.89:443 | transport: tcp | security: reality | sni: key-master-saver.com | credential: 792adb6f-cf3d-0001-92a7-018295ec24e6 (flow: xtls-rprx-vision)
-Mahsa 131 (mtn/sub_3.txt): protocol: vless | server: 109.122.195.183:25565 | transport: xhttp | security: reality | sni: www.pinterest.com | credential: 06fcc3c9-1853-4eaa-8ba4-de6b9a798939
-Mahsa 132 (mtn/sub_3.txt): protocol: vless | server: 196.240.125.226:8443 | transport: tcp | security: tls | sni: api-v1-6b0f0c5e.vmagnum.win | credential: f961f022-999a-4ab0-b875-d19c03ad2c1c (flow: xtls-rprx-vision)
-Mahsa 133 (mtn/sub_3.txt): protocol: vmess | server: 38.91.107.49:18000 | transport: raw | credential: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-Mahsa 134 (mtn/sub_3.txt): protocol: vmess | server: 154.47.19.225:1270 | transport: tcp | security: tls | sni: xmfhlpy.com | credential: 5c040f1d-45db-43bd-8d46-e4950e433735
-Mahsa 135 (mtn/sub_3.txt): protocol: vless | server: fr-free.fastestrelay.com:443 | transport: ws | security: tls | sni: fr-free.fastestrelay.com | path: /700gvl | credential: 364D2D52-E61E-4E52-80EC-2BC6BDF15349
-Mahsa 136 (mtn/sub_3.txt): protocol: vless | server: 141.0.187.228:11443 | transport: tcp | security: reality | sni: 141.0.187.228 | credential: f7e79ddc-5bf0-4bc3-9506-0120bdca37a2 (flow: xtls-rprx-vision)
-Mahsa 137 (mtn/sub_4.txt): protocol: vless | server: fi3.nucu4ka.space:4443 | transport: tcp | security: reality | sni: bobaibiba.site | credential: a7c34591-cc3c-49fb-a270-6f4ef8e12de3 (flow: xtls-rprx-vision)
-Mahsa 138 (mtn/sub_4.txt): protocol: vless | server: 147.45.61.144:443 | transport: tcp | security: reality | sni: s2.frenchymyrsep.click | credential: 04812b68-47ad-48ee-b96d-ab9127679634 (flow: xtls-rprx-vision)
-Mahsa 139 (mtn/sub_4.txt): protocol: vless | server: 46.62.152.237:8009 | transport: tcp | security: tls | sni: hy.cksurge.ir | credential: d5d738da-85e7-5ed0-fad0-491488c77ccf
-Mahsa 140 (mtn/sub_4.txt): protocol: vmess | server: 38.91.107.49:18000 | transport: tcp | credential: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-Mahsa 141 (mtn/sub_4.txt): protocol: vless | server: 147.45.61.144:443 | transport: tcp | security: reality | sni: s2.frenchymyrsep.click | credential: 04812b68-47ad-48ee-b96d-ab9127679634 (flow: xtls-rprx-vision)
-Mahsa 142 (mtn/sub_4.txt): protocol: vmess | server: 38.110.1.246:18000 | transport: tcp | credential: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+Mahsa 089 (mci/sub_4.txt): protocol: shadowsocks | server: 82.38.31.215:8080 | transport: tcp | credential: chacha20-ietf-poly1305:k1dBOmOB4oqi7Ump37a1bQ
+Mahsa 090 (mci/sub_4.txt): protocol: shadowsocks | server: 156.67.120.205:51628 | transport: tcp | credential: chacha20-ietf-poly1305:29ZZXVa34x7sC48w9FKQ54UKHiJJGTVgKFppBRgviLrVCAYVVyKZdD3obbpjCyk31V5b2G2d7xzqmaPBFdcheCVB9UQ4ZghF
+Mahsa 091 (mci/sub_4.txt): unreadable link
+Mahsa 092 (mci/sub_4.txt): protocol: vmess | server: 154.47.19.225:1270 | transport: tcp | security: tls | sni: xmfhlpy.com | credential: 5c040f1d-45db-43bd-8d46-e4950e433735
+Mahsa 093 (mci/sub_4.txt): protocol: shadowsocks | server: 82.152.132.211:8044 | transport: tcp | credential: chacha20-ietf-poly1305:iRQmIkswFo5Mf1IcqDHeL3gyB0ZYL49f
+Mahsa 094 (mci/sub_4.txt): unreadable link
+Mahsa 095 (mci/sub_4.txt): protocol: shadowsocks | server: 82.38.31.220:8080 | transport: tcp | credential: chacha20-poly1305:k1dBOmOB4oqi7Ump37a1bQ
+Mahsa 096 (mci/sub_4.txt): protocol: vmess | server: 169.197.142.22:18000 | transport: tcp | credential: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+Mahsa 097 (mci/sub_4.txt): unreadable link
+Mahsa 098 (mci/sub_4.txt): protocol: shadowsocks | server: 162.251.62.31:19999 | transport: tcp | credential: aes-256-gcm:ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+Mahsa 099 (mci/sub_4.txt): protocol: vmess | server: 38.91.107.49:18000 | transport: tcp | credential: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+Mahsa 100 (mci/sub_4.txt): protocol: vmess | server: 38.91.107.49:18000 | transport: tcp | credential: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+Mahsa 101 (mci/sub_4.txt): protocol: vmess | server: 169.197.142.22:18000 | transport: tcp | credential: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+Mahsa 102 (mci/sub_4.txt): protocol: vmess | server: 38.91.107.49:18000 | transport: tcp | credential: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+Mahsa 103 (mci/sub_4.txt): unreadable link
+Mahsa 104 (mci/sub_4.txt): unreadable link
+Mahsa 105 (mci/sub_4.txt): protocol: vless | server: 149.88.106.72:52014 | transport: tcp | security: reality | sni: cloudflare.com | credential: 652c1a22-1b2a-42f0-8b01-16de5ca99da3 (flow: xtls-rprx-vision)
+Mahsa 106 (mci/sub_4.txt): protocol: vmess | server: 169.197.142.22:18000 | transport: raw | credential: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+Mahsa 107 (mci/sub_4.txt): protocol: vless | server: 191.217.215.186:2053 | transport: tcp | security: tls | sni: 191.217.215.186 | credential: fbe22815-0718-4eae-816f-e91c67d15b54 (flow: xtls-rprx-vision)
+Mahsa 108 (mci/sub_4.txt): protocol: vmess | server: 169.197.142.22:18000 | transport: tcp | credential: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+Mahsa 109 (mci/sub_4.txt): protocol: vless | server: 62.93.166.168:52014 | transport: tcp | security: reality | sni: cloudflare.com | credential: 652c1a22-1b2a-42f0-8b01-16de5ca99da3 (flow: xtls-rprx-vision)
+Mahsa 110 (mtn/sub_1.txt): protocol: vless | server: 9.247.54.228:443 | transport: xhttp | security: reality | sni: fc82dfx.nl8.h1clayd.click | credential: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+Mahsa 111 (mtn/sub_1.txt): protocol: vless | server: 147.45.61.144:443 | transport: tcp | security: reality | sni: s2.frenchymyrsep.click | credential: 04812b68-47ad-48ee-b96d-ab9127679634 (flow: xtls-rprx-vision)
+Mahsa 112 (mtn/sub_1.txt): protocol: vless | server: 91.107.185.86:16893 | transport: tcp | security: reality | sni: play.google.com | credential: 80256d6f-7cd3-4a3a-8df6-2981e52551dc
+Mahsa 113 (mtn/sub_1.txt): protocol: shadowsocks | server: 8.211.8.225:443 | transport: tcp | credential: 2022-blake3-chacha20-poly1305:8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+Mahsa 114 (mtn/sub_1.txt): protocol: vless | server: 93.123.101.198:443 | transport: tcp | security: reality | sni: de14-r.bankai.party | credential: a346c521-7a7f-452b-9356-a4893feb5982 (flow: xtls-rprx-vision)
+Mahsa 115 (mtn/sub_1.txt): protocol: vmess | server: 154.47.19.225:1270 | transport: tcp | security: tls | sni: xmfhlpy.com | credential: 5c040f1d-45db-43bd-8d46-e4950e433735
+Mahsa 116 (mtn/sub_1.txt): protocol: vless | server: 31.56.18.99:443 | transport: tcp | security: reality | sni: play.cloudconsole.ru | credential: 0ef68b29-266e-4e0a-b935-eaa02975a439 (flow: xtls-rprx-vision)
+Mahsa 117 (mtn/sub_1.txt): protocol: vmess | server: 38.91.107.49:18000 | transport: tcp | credential: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+Mahsa 118 (mtn/sub_1.txt): protocol: shadowsocks | server: 47.245.170.82:443 | transport: tcp | credential: 2022-blake3-chacha20-poly1305:8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+Mahsa 119 (mtn/sub_1.txt): protocol: shadowsocks | server: 8.211.38.164:443 | transport: tcp | credential: 2022-blake3-chacha20-poly1305:8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+Mahsa 120 (mtn/sub_1.txt): protocol: vless | server: fr-free.fastestrelay.com:443 | transport: ws | security: tls | sni: fr-free.fastestrelay.com | path: /700gvl | credential: 364D2D52-E61E-4E52-80EC-2BC6BDF15349
+Mahsa 121 (mtn/sub_2.txt): protocol: vless | server: 91.107.185.86:16893 | transport: tcp | security: reality | sni: play.google.com | credential: 80256d6f-7cd3-4a3a-8df6-2981e52551dc
+Mahsa 122 (mtn/sub_2.txt): protocol: vless | server: 147.45.61.144:443 | transport: tcp | security: reality | sni: s2.frenchymyrsep.click | credential: 04812b68-47ad-48ee-b96d-ab9127679634 (flow: xtls-rprx-vision)
+Mahsa 123 (mtn/sub_2.txt): protocol: vless | server: 147.45.61.144:443 | transport: tcp | security: reality | sni: s2.frenchymyrsep.click | credential: 04812b68-47ad-48ee-b96d-ab9127679634 (flow: xtls-rprx-vision)
+Mahsa 124 (mtn/sub_2.txt): protocol: vmess | server: 38.110.1.246:18000 | transport: tcp | credential: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+Mahsa 125 (mtn/sub_2.txt): protocol: vless | server: 9.247.54.228:443 | transport: xhttp | security: reality | sni: fc82dfx.nl8.h1clayd.click | credential: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+Mahsa 126 (mtn/sub_2.txt): protocol: vless | server: 94.228.222.89:443 | transport: tcp | security: reality | sni: key-master-saver.com | credential: 792adb6f-cf3d-0001-92a7-018295ec24e6 (flow: xtls-rprx-vision)
+Mahsa 127 (mtn/sub_2.txt): protocol: vless | server: 46.62.152.237:8009 | transport: tcp | security: tls | sni: hy.cksurge.ir | credential: d5d738da-85e7-5ed0-fad0-491488c77ccf
+Mahsa 128 (mtn/sub_2.txt): protocol: vless | server: 216.106.185.158:443 | transport: tcp | security: tls | sni: kuruish.org | credential: 03fcc618-b93d-6796-6aed-8a38c975d581
+Mahsa 129 (mtn/sub_2.txt): protocol: vless | server: 31.77.144.255:8444 | transport: xhttp | security: reality | sni: www.amd.com | credential: 95580a09-cce7-4b62-af74-a514083ba9e4
+Mahsa 130 (mtn/sub_2.txt): protocol: vless | server: 141.0.187.228:11443 | transport: tcp | security: reality | sni: 141.0.187.228 | credential: f7e79ddc-5bf0-4bc3-9506-0120bdca37a2 (flow: xtls-rprx-vision)
+Mahsa 131 (mtn/sub_3.txt): protocol: vless | server: 164.37.224.246:443 | transport: xhttp | security: reality | sni: fc82dfx.nl8.h1clayd.click | credential: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+Mahsa 132 (mtn/sub_3.txt): protocol: vmess | server: 38.110.1.246:18000 | transport: tcp | credential: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+Mahsa 133 (mtn/sub_3.txt): protocol: vless | server: 195.206.235.139:443 | transport: xhttp | security: reality | sni: fc82dfx.nl8.h1clayd.click | credential: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+Mahsa 134 (mtn/sub_3.txt): protocol: shadowsocks | server: leviko-ch5435.shopingggg.ir:443 | transport: tcp | credential: chacha20-ietf-poly1305:ncIkubmoDGslAA
+Mahsa 135 (mtn/sub_3.txt): protocol: vless | server: 45.144.112.55:443 | transport: tcp | security: reality | sni: yahoo.com | credential: d65cc14c-f53f-4fe2-b262-97856601319c (flow: xtls-rprx-vision)
+Mahsa 136 (mtn/sub_3.txt): protocol: vless | server: 94.228.222.89:443 | transport: tcp | security: reality | sni: key-master-saver.com | credential: 792adb6f-cf3d-0001-92a7-018295ec24e6 (flow: xtls-rprx-vision)
+Mahsa 137 (mtn/sub_3.txt): protocol: vless | server: fi3.nucu4ka.space:4443 | transport: tcp | security: reality | sni: bobaibiba.site | credential: a7c34591-cc3c-49fb-a270-6f4ef8e12de3 (flow: xtls-rprx-vision)
+Mahsa 138 (mtn/sub_3.txt): protocol: vmess | server: 38.110.1.246:18000 | transport: tcp | credential: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+Mahsa 139 (mtn/sub_4.txt): protocol: vless | server: fi3.nucu4ka.space:4443 | transport: tcp | security: reality | sni: bobaibiba.site | credential: a7c34591-cc3c-49fb-a270-6f4ef8e12de3 (flow: xtls-rprx-vision)
+Mahsa 140 (mtn/sub_4.txt): protocol: vless | server: 77.83.247.149:443 | transport: tcp | security: reality | sni: www.cloudflare.com | credential: 22ddd10f-c3c9-5f31-a315-1b8928b4a38c (flow: xtls-rprx-vision)
+Mahsa 141 (mtn/sub_4.txt): protocol: vless | server: 193.3.189.14:443 | transport: tcp | security: reality | sni: ea3933t.fi1.h1clayd.click | credential: 891f0db1-7a8c-40b5-9c47-39f540e12c64
+Mahsa 142 (mtn/sub_4.txt): protocol: vmess | server: 38.91.107.49:18000 | transport: tcp | credential: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
 Mahsa 143 (mtn/sub_4.txt): protocol: shadowsocks | server: 149.40.57.135:19999 | transport: tcp | credential: aes-256-gcm:ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-Mahsa 144 (mtn/sub_4.txt): protocol: vless | server: 9.247.54.228:443 | transport: xhttp | security: reality | sni: fc82dfx.nl8.h1clayd.click | credential: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-Mahsa 145 (mtn/sub_4.txt): protocol: vless | server: 94.228.222.89:443 | transport: tcp | security: reality | sni: key-master-saver.com | credential: 792adb6f-cf3d-0001-92a7-018295ec24e6 (flow: xtls-rprx-vision)
-Mahsa 146 (mtn/sub_4.txt): protocol: vless | server: 31.77.144.255:8444 | transport: xhttp | security: reality | sni: www.amd.com | credential: 95580a09-cce7-4b62-af74-a514083ba9e4
-Mahsa 147 (mtn/sub_4.txt): protocol: vless | server: 77.239.124.122:8443 | transport: tcp | security: reality | sni: www.samsung.com | credential: f2af602e-d3e5-4dfe-9821-f779cb704130 (flow: xtls-rprx-vision)
-Mahsa 148 (mtn/sub_4.txt): protocol: vless | server: 31.56.18.99:443 | transport: tcp | security: reality | sni: play.cloudconsole.ru | credential: 0ef68b29-266e-4e0a-b935-eaa02975a439 (flow: xtls-rprx-vision)
-Mahsa 149 (mtn/sub_4.txt): protocol: vless | server: 45.145.56.134:443 | transport: grpc | security: tls | sni: de5.omgcloud.ru | credential: 881ae950-6a86-491e-aa90-7087d243637c
-Mahsa 150 (segment/test_sub.txt): protocol: vless | server: nasnet-851599281-direct.peyvandha.co:443 | transport: tcp | security: tls | sni: nasnet-851599281-direct.peyvandha.co | credential: nasnet (flow: xtls-rprx-vision)
-Mahsa 151 (segment/test_sub.txt): protocol: vless | server: zula.ir:8443 | transport: xhttp | security: tls | sni: nasnet-os2-vlxh1.peyvandha.co | credential: nasnet
-Mahsa 152 (segment/test_sub.txt): protocol: vless | server: nasnet-571299667-direct.mashallahbet.com:8443 | transport: xhttp | security: tls | sni: nasnet-571299667-direct.rahavard365.co | credential: nasnet
-Mahsa 153 (segment/test_sub.txt): protocol: vless | server: nasnet.ov1.vltctl1.khastehnabashi.com:443 | transport: tcp | security: tls | sni: nasnet-571299667-direct.rahavard365.co | credential: nasnet (flow: xtls-rprx-vision)
-Mahsa 154 (segment/test_sub.txt): protocol: vless | server: nasnet-8515993155-direct.peyvandha.co:443 | transport: tcp | security: tls | sni: nasnet-8515993155-direct.peyvandha.co | credential: nasnet (flow: xtls-rprx-vision)
+Mahsa 144 (mtn/sub_4.txt): protocol: vless | server: 94.228.222.89:443 | transport: tcp | security: reality | sni: key-master-saver.com | credential: 792adb6f-cf3d-0001-92a7-018295ec24e6 (flow: xtls-rprx-vision)
+Mahsa 145 (mtn/sub_4.txt): protocol: vmess | server: 154.47.19.225:1270 | transport: tcp | security: tls | sni: xmfhlpy.com | credential: 5c040f1d-45db-43bd-8d46-e4950e433735
+Mahsa 146 (mtn/sub_4.txt): protocol: vless | server: 109.122.195.183:25565 | transport: xhttp | security: reality | sni: www.pinterest.com | credential: 06fcc3c9-1853-4eaa-8ba4-de6b9a798939
+Mahsa 147 (mtn/sub_4.txt): protocol: vless | server: 196.240.125.226:8443 | transport: tcp | security: tls | sni: api-v1-6b0f0c5e.vmagnum.win | credential: f961f022-999a-4ab0-b875-d19c03ad2c1c (flow: xtls-rprx-vision)
+Mahsa 148 (mtn/sub_4.txt): protocol: vless | server: 167.17.70.66:443 | transport: ws | security: tls | sni: fr-free.fastestrelay.com | path: /700gvl | credential: 364D2D52-E61E-4E52-80EC-2BC6BDF15349
+Mahsa 149 (mtn/sub_4.txt): protocol: shadowsocks | server: 149.40.57.133:19999 | transport: tcp | credential: aes-256-gcm:ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+Mahsa 150 (mtn/sub_4.txt): protocol: vless | server: fr-free.fastestrelay.com:443 | transport: ws | security: tls | sni: fr-free.fastestrelay.com | path: /700gvl | credential: 364D2D52-E61E-4E52-80EC-2BC6BDF15349
+Mahsa 151 (mtn/sub_4.txt): protocol: vless | server: 45.145.56.134:443 | transport: grpc | security: tls | sni: de5.omgcloud.ru | credential: 881ae950-6a86-491e-aa90-7087d243637c
+Mahsa 152 (segment/test_sub.txt): protocol: vless | server: nasnet-851599281-direct.peyvandha.co:443 | transport: tcp | security: tls | sni: nasnet-851599281-direct.peyvandha.co | credential: nasnet (flow: xtls-rprx-vision)
+Mahsa 153 (segment/test_sub.txt): protocol: vless | server: zula.ir:8443 | transport: xhttp | security: tls | sni: nasnet-os2-vlxh1.peyvandha.co | credential: nasnet
+Mahsa 154 (segment/test_sub.txt): protocol: vless | server: nasnet-571299667-direct.mashallahbet.com:8443 | transport: xhttp | security: tls | sni: nasnet-571299667-direct.rahavard365.co | credential: nasnet
+Mahsa 155 (segment/test_sub.txt): protocol: vless | server: nasnet.ov1.vltctl1.khastehnabashi.com:443 | transport: tcp | security: tls | sni: nasnet-571299667-direct.rahavard365.co | credential: nasnet (flow: xtls-rprx-vision)
+Mahsa 156 (segment/test_sub.txt): protocol: vless | server: nasnet-8515993155-direct.peyvandha.co:443 | transport: tcp | security: tls | sni: nasnet-8515993155-direct.peyvandha.co | credential: nasnet (flow: xtls-rprx-vision)
 Mahsa fragment fragment/fakehost_ws80.json #1: protocol: vless | server: 172.67.73.38:80 | transport: ws | path: /?ed=2048 | credential: 75a7a664-c179-43bc-8190-cb533e71befe
 Mahsa fragment fragment/tlshello_ws443_IranBypass.json #1: protocol: vless | server: digitalocean.com:443 | transport: ws | security: tls | sni: cDN3.irAnboOk.shoP | allowInsecure: true | path: /?ed=2048 | credential: 75a7a664-c179-43bc-8190-cb533e71befe
 Mahsa fragment fragment/tlshello_ws443_noGeoip.json #1: protocol: vless | server: digitalocean.com:443 | transport: ws | security: tls | sni: CDn3.IraNBoOK.sHOp | allowInsecure: true | path: /?ed=2048 | credential: 75a7a664-c179-43bc-8190-cb533e71befe
