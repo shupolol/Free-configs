@@ -1,10 +1,10 @@
 {
-  "checked_at": "2026-12-06T11:12:08Z",
+  "checked_at": "2026-12-06T11:53:19Z",
   "total": 55,
   "working": 43,
   "broken": 12,
   "unchecked": [],
-  "elapsed_seconds": 3.0,
+  "elapsed_seconds": 2.6,
   "channels": [
     {
       "channel": "vlessconfig",
