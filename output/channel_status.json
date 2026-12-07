@@ -1,36 +1,36 @@
 {
-  "checked_at": "2026-12-07T01:15:30Z",
+  "checked_at": "2026-12-07T09:52:36Z",
   "total": 55,
   "working": 43,
   "broken": 12,
   "unchecked": [],
-  "elapsed_seconds": 3.2,
+  "elapsed_seconds": 3.1,
   "channels": [
     {
       "channel": "vlessconfig",
       "ok": true,
-      "links": 14,
+      "links": 12,
       "posts": 21,
       "error": ""
     },
     {
       "channel": "ConfigV2rayNG",
       "ok": true,
-      "links": 252,
-      "posts": 21,
+      "links": 275,
+      "posts": 20,
       "error": ""
     },
     {
       "channel": "orange_vpns",
       "ok": true,
-      "links": 146,
+      "links": 141,
       "posts": 20,
       "error": ""
     },
     {
       "channel": "oneclickvpnkeys",
       "ok": true,
-      "links": 62,
+      "links": 86,
       "posts": 17,
       "error": ""
     },
@@ -79,7 +79,7 @@
     {
       "channel": "proxy_mtm",
       "ok": true,
-      "links": 206,
+      "links": 194,
       "posts": 19,
       "error": ""
     },
@@ -150,7 +150,7 @@
       "channel": "ELiV2RAY",
       "ok": true,
       "links": 10,
-      "posts": 21,
+      "posts": 22,
       "error": ""
     },
     {
@@ -177,7 +177,7 @@
     {
       "channel": "DirectVPN",
       "ok": true,
-      "links": 14,
+      "links": 12,
       "posts": 21,
       "error": ""
     },
@@ -269,7 +269,7 @@
       "channel": "ManVPN",
       "ok": true,
       "links": 20,
-      "posts": 19,
+      "posts": 20,
       "error": ""
     },
     {
@@ -282,7 +282,7 @@
     {
       "channel": "filembad",
       "ok": true,
-      "links": 101,
+      "links": 102,
       "posts": 20,
       "error": ""
     },
@@ -296,7 +296,7 @@
     {
       "channel": "v2rayNG_Matsuri",
       "ok": true,
-      "links": 75,
+      "links": 84,
       "posts": 20,
       "error": ""
     },
@@ -332,7 +332,7 @@
       "channel": "shadowproxy66",
       "ok": false,
       "links": 0,
-      "posts": 10,
+      "posts": 15,
       "error": "no config links in the preview"
     },
     {
