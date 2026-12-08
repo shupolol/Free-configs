@@ -1,43 +1,43 @@
 {
-  "checked_at": "2026-12-08T08:32:09Z",
+  "checked_at": "2026-12-08T14:24:35Z",
   "total": 55,
   "working": 43,
   "broken": 12,
   "unchecked": [],
-  "elapsed_seconds": 3.9,
+  "elapsed_seconds": 2.6,
   "channels": [
     {
       "channel": "vlessconfig",
       "ok": true,
-      "links": 14,
+      "links": 12,
       "posts": 22,
       "error": ""
     },
     {
       "channel": "ConfigV2rayNG",
       "ok": true,
-      "links": 260,
+      "links": 303,
       "posts": 20,
       "error": ""
     },
     {
       "channel": "orange_vpns",
       "ok": true,
-      "links": 146,
+      "links": 152,
       "posts": 20,
       "error": ""
     },
     {
       "channel": "oneclickvpnkeys",
       "ok": true,
-      "links": 100,
+      "links": 96,
       "posts": 19,
       "error": ""
     },
     {
       "channel": "V2ray_Alpha",
       "ok": true,
-      "links": 104,
+      "links": 105,
       "posts": 20,
       "error": ""
     },
@@ -79,7 +79,7 @@
     {
       "channel": "proxy_mtm",
       "ok": true,
-      "links": 70,
+      "links": 84,
       "posts": 19,
       "error": ""
     },
@@ -177,7 +177,7 @@
     {
       "channel": "DirectVPN",
       "ok": true,
-      "links": 14,
+      "links": 12,
       "posts": 22,
       "error": ""
     },
@@ -254,7 +254,7 @@
     {
       "channel": "v2rayng_fast",
       "ok": true,
-      "links": 23,
+      "links": 17,
       "posts": 15,
       "error": ""
     },
@@ -381,7 +381,7 @@
       "channel": "NetMeli9",
       "ok": false,
       "links": 0,
-      "posts": 21,
+      "posts": 20,
       "error": "no config links in the preview"
     },
     {
