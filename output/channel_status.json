@@ -1,10 +1,10 @@
 {
-  "checked_at": "2026-12-07T23:28:07Z",
+  "checked_at": "2026-12-08T08:32:09Z",
   "total": 55,
   "working": 43,
   "broken": 12,
   "unchecked": [],
-  "elapsed_seconds": 3.1,
+  "elapsed_seconds": 3.9,
   "channels": [
     {
       "channel": "vlessconfig",
@@ -16,21 +16,21 @@
     {
       "channel": "ConfigV2rayNG",
       "ok": true,
-      "links": 275,
+      "links": 260,
       "posts": 20,
       "error": ""
     },
     {
       "channel": "orange_vpns",
       "ok": true,
-      "links": 143,
+      "links": 146,
       "posts": 20,
       "error": ""
     },
     {
       "channel": "oneclickvpnkeys",
       "ok": true,
-      "links": 80,
+      "links": 100,
       "posts": 19,
       "error": ""
     },
@@ -51,7 +51,7 @@
     {
       "channel": "fastkanfig",
       "ok": true,
-      "links": 78,
+      "links": 80,
       "posts": 20,
       "error": ""
     },
@@ -79,7 +79,7 @@
     {
       "channel": "proxy_mtm",
       "ok": true,
-      "links": 81,
+      "links": 70,
       "posts": 19,
       "error": ""
     },
@@ -282,7 +282,7 @@
     {
       "channel": "filembad",
       "ok": true,
-      "links": 91,
+      "links": 108,
       "posts": 20,
       "error": ""
     },
@@ -297,7 +297,7 @@
       "channel": "v2rayNG_Matsuri",
       "ok": true,
       "links": 96,
-      "posts": 21,
+      "posts": 22,
       "error": ""
     },
     {
@@ -388,7 +388,7 @@
       "channel": "XpnTeam",
       "ok": false,
       "links": 0,
-      "posts": 30,
+      "posts": 29,
       "error": "no config links in the preview"
     }
   ]
