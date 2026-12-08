@@ -1,43 +1,43 @@
 {
-  "checked_at": "2026-12-08T14:24:35Z",
+  "checked_at": "2026-12-08T20:48:55Z",
   "total": 55,
   "working": 43,
   "broken": 12,
   "unchecked": [],
-  "elapsed_seconds": 2.6,
+  "elapsed_seconds": 4.1,
   "channels": [
     {
       "channel": "vlessconfig",
       "ok": true,
-      "links": 12,
-      "posts": 22,
+      "links": 15,
+      "posts": 20,
       "error": ""
     },
     {
       "channel": "ConfigV2rayNG",
       "ok": true,
-      "links": 303,
+      "links": 332,
       "posts": 20,
       "error": ""
     },
     {
       "channel": "orange_vpns",
       "ok": true,
-      "links": 152,
+      "links": 151,
       "posts": 20,
       "error": ""
     },
     {
       "channel": "oneclickvpnkeys",
       "ok": true,
-      "links": 96,
-      "posts": 19,
+      "links": 72,
+      "posts": 18,
       "error": ""
     },
     {
       "channel": "V2ray_Alpha",
       "ok": true,
-      "links": 105,
+      "links": 106,
       "posts": 20,
       "error": ""
     },
@@ -51,7 +51,7 @@
     {
       "channel": "fastkanfig",
       "ok": true,
-      "links": 80,
+      "links": 82,
       "posts": 20,
       "error": ""
     },
@@ -79,7 +79,7 @@
     {
       "channel": "proxy_mtm",
       "ok": true,
-      "links": 84,
+      "links": 88,
       "posts": 19,
       "error": ""
     },
@@ -93,7 +93,7 @@
     {
       "channel": "OutlineReleasedKey",
       "ok": true,
-      "links": 42,
+      "links": 41,
       "posts": 18,
       "error": ""
     },
@@ -177,8 +177,8 @@
     {
       "channel": "DirectVPN",
       "ok": true,
-      "links": 12,
-      "posts": 22,
+      "links": 15,
+      "posts": 20,
       "error": ""
     },
     {
@@ -254,8 +254,8 @@
     {
       "channel": "v2rayng_fast",
       "ok": true,
-      "links": 17,
-      "posts": 15,
+      "links": 5,
+      "posts": 12,
       "error": ""
     },
     {
@@ -282,21 +282,21 @@
     {
       "channel": "filembad",
       "ok": true,
-      "links": 108,
+      "links": 84,
       "posts": 20,
       "error": ""
     },
     {
       "channel": "canfingV2rayNG",
       "ok": true,
-      "links": 27,
-      "posts": 19,
+      "links": 29,
+      "posts": 20,
       "error": ""
     },
     {
       "channel": "v2rayNG_Matsuri",
       "ok": true,
-      "links": 96,
+      "links": 84,
       "posts": 22,
       "error": ""
     },
@@ -332,7 +332,7 @@
       "channel": "shadowproxy66",
       "ok": false,
       "links": 0,
-      "posts": 16,
+      "posts": 14,
       "error": "no config links in the preview"
     },
     {
