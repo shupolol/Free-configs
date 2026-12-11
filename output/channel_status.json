@@ -1,10 +1,10 @@
 {
-  "checked_at": "2026-12-11T17:05:48Z",
+  "checked_at": "2026-12-11T19:32:00Z",
   "total": 55,
   "working": 43,
   "broken": 12,
   "unchecked": [],
-  "elapsed_seconds": 3.1,
+  "elapsed_seconds": 2.6,
   "channels": [
     {
       "channel": "vlessconfig",
@@ -23,7 +23,7 @@
     {
       "channel": "orange_vpns",
       "ok": true,
-      "links": 163,
+      "links": 167,
       "posts": 20,
       "error": ""
     },
@@ -37,7 +37,7 @@
     {
       "channel": "V2ray_Alpha",
       "ok": true,
-      "links": 90,
+      "links": 86,
       "posts": 20,
       "error": ""
     },
@@ -135,7 +135,7 @@
     {
       "channel": "v2ray_free_conf",
       "ok": true,
-      "links": 19,
+      "links": 20,
       "posts": 20,
       "error": ""
     },
@@ -255,7 +255,7 @@
       "channel": "v2rayng_fast",
       "ok": true,
       "links": 7,
-      "posts": 12,
+      "posts": 13,
       "error": ""
     },
     {
@@ -282,7 +282,7 @@
     {
       "channel": "filembad",
       "ok": true,
-      "links": 101,
+      "links": 108,
       "posts": 20,
       "error": ""
     },
@@ -296,7 +296,7 @@
     {
       "channel": "v2rayNG_Matsuri",
       "ok": true,
-      "links": 62,
+      "links": 56,
       "posts": 21,
       "error": ""
     },
