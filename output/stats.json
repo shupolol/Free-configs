@@ -2,13 +2,13 @@
   "tested": 50047,
   "available": 55980,
   "working": 200,
-  "updated_at": "2026-12-11T17:08:58Z",
+  "updated_at": "2026-12-12T08:49:52Z",
   "all_configs": {
-    "tested": 5317,
-    "candidates": 5317,
-    "working": 1409,
-    "written": 1409,
-    "kept_from_previous": 1303,
+    "tested": 5320,
+    "candidates": 5320,
+    "working": 1546,
+    "written": 1546,
+    "kept_from_previous": 1271,
     "telegram_channels": [
       "vlessconfig",
       "ConfigV2rayNG",
@@ -56,11 +56,11 @@
     ]
   },
   "preferred_secure": {
-    "tested": 4607,
-    "candidates": 4607,
-    "working": 784,
+    "tested": 4597,
+    "candidates": 4597,
+    "working": 877,
     "written": 200,
-    "kept_from_previous": 146,
+    "kept_from_previous": 174,
     "preferred_countries": [],
     "telegram_channels": [
       "vlessconfig",
@@ -110,13 +110,13 @@
   },
   "flclash": {
     "source": "all_configs.txt",
-    "input": 1409,
-    "written": 469,
-    "duplicates": 912,
-    "unsupported": 28,
+    "input": 1546,
+    "written": 520,
+    "duplicates": 1013,
+    "unsupported": 13,
     "skipped_reasons": {
-      "unsupported transport 'xhttp'": 27,
-      "unsupported transport 'httpupgrade'": 1
+      "unsupported transport 'xhttp'": 11,
+      "unsupported transport 'httpupgrade'": 2
     },
     "auto_group": 60,
     "telegram_channels": [

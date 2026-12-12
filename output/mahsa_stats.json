@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-11T19:32:01Z",
+  "updated_at": "2026-12-12T08:46:55Z",
   "repo": "mahsanet/MahsaFreeConfig",
   "files_read": 35,
-  "links": 143,
-  "readable": 146,
+  "links": 147,
+  "readable": 150,
   "xray_configs": 124,
   "skipped": {
     "app/sub.txt": "no share links (encrypted or not a share-link file)",
