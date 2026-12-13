@@ -1,10 +1,10 @@
 {
-  "checked_at": "2026-12-13T13:59:42Z",
+  "checked_at": "2026-12-13T17:40:13Z",
   "total": 55,
   "working": 44,
   "broken": 11,
   "unchecked": [],
-  "elapsed_seconds": 3.8,
+  "elapsed_seconds": 2.9,
   "channels": [
     {
       "channel": "vlessconfig",
@@ -30,7 +30,7 @@
     {
       "channel": "oneclickvpnkeys",
       "ok": true,
-      "links": 65,
+      "links": 66,
       "posts": 14,
       "error": ""
     },
@@ -51,7 +51,7 @@
     {
       "channel": "fastkanfig",
       "ok": true,
-      "links": 95,
+      "links": 116,
       "posts": 20,
       "error": ""
     },
@@ -79,7 +79,7 @@
     {
       "channel": "proxy_mtm",
       "ok": true,
-      "links": 179,
+      "links": 170,
       "posts": 19,
       "error": ""
     },
@@ -135,7 +135,7 @@
     {
       "channel": "v2ray_free_conf",
       "ok": true,
-      "links": 20,
+      "links": 19,
       "posts": 20,
       "error": ""
     },
@@ -268,7 +268,7 @@
     {
       "channel": "ManVPN",
       "ok": true,
-      "links": 20,
+      "links": 22,
       "posts": 20,
       "error": ""
     },
@@ -282,14 +282,14 @@
     {
       "channel": "filembad",
       "ok": true,
-      "links": 108,
+      "links": 96,
       "posts": 20,
       "error": ""
     },
     {
       "channel": "canfingV2rayNG",
       "ok": true,
-      "links": 35,
+      "links": 40,
       "posts": 19,
       "error": ""
     },
@@ -308,6 +308,13 @@
       "error": ""
     },
     {
+      "channel": "v2ray_configs_pool",
+      "ok": true,
+      "links": 10,
+      "posts": 2,
+      "error": ""
+    },
+    {
       "channel": "ProxyMtpVPN",
       "ok": false,
       "links": 0,
@@ -322,17 +329,10 @@
       "error": "no config links in the preview"
     },
     {
-      "channel": "v2ray_configs_pool",
-      "ok": true,
-      "links": 10,
-      "posts": 2,
-      "error": ""
-    },
-    {
       "channel": "shadowproxy66",
       "ok": false,
       "links": 0,
-      "posts": 8,
+      "posts": 9,
       "error": "no config links in the preview"
     },
     {
