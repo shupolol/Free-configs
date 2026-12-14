@@ -2,13 +2,13 @@
   "tested": 50047,
   "available": 55980,
   "working": 200,
-  "updated_at": "2026-12-13T14:03:11Z",
+  "updated_at": "2026-12-14T04:56:22Z",
   "all_configs": {
-    "tested": 5512,
-    "candidates": 5512,
-    "working": 1626,
-    "written": 1626,
-    "kept_from_previous": 1532,
+    "tested": 5429,
+    "candidates": 5429,
+    "working": 1709,
+    "written": 1709,
+    "kept_from_previous": 1476,
     "telegram_channels": [
       "vlessconfig",
       "ConfigV2rayNG",
@@ -57,11 +57,11 @@
     ]
   },
   "preferred_secure": {
-    "tested": 4766,
-    "candidates": 4766,
-    "working": 964,
+    "tested": 4702,
+    "candidates": 4702,
+    "working": 1039,
     "written": 200,
-    "kept_from_previous": 142,
+    "kept_from_previous": 189,
     "preferred_countries": [],
     "telegram_channels": [
       "vlessconfig",
@@ -112,12 +112,12 @@
   },
   "flclash": {
     "source": "all_configs.txt",
-    "input": 1626,
-    "written": 538,
-    "duplicates": 1060,
-    "unsupported": 28,
+    "input": 1709,
+    "written": 578,
+    "duplicates": 1101,
+    "unsupported": 30,
     "skipped_reasons": {
-      "unsupported transport 'xhttp'": 26,
+      "unsupported transport 'xhttp'": 28,
       "unsupported transport 'httpupgrade'": 2
     },
     "auto_group": 60,
