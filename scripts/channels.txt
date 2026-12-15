@@ -9,7 +9,6 @@ oneclickvpnkeys
 V2ray_Alpha
 tv2rayrr
 fastkanfig
-Hope_Net
 An0nymousTeam
 v2Source
 proxy_mtm
