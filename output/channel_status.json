@@ -1,10 +1,10 @@
 {
-  "checked_at": "2026-12-15T23:03:47Z",
-  "total": 55,
+  "checked_at": "2026-12-16T07:34:29Z",
+  "total": 54,
   "working": 43,
-  "broken": 12,
+  "broken": 11,
   "unchecked": [],
-  "elapsed_seconds": 3.7,
+  "elapsed_seconds": 4.2,
   "channels": [
     {
       "channel": "vlessconfig",
@@ -23,21 +23,21 @@
     {
       "channel": "orange_vpns",
       "ok": true,
-      "links": 132,
+      "links": 125,
       "posts": 20,
       "error": ""
     },
     {
       "channel": "oneclickvpnkeys",
       "ok": true,
-      "links": 97,
+      "links": 114,
       "posts": 20,
       "error": ""
     },
     {
       "channel": "V2ray_Alpha",
       "ok": true,
-      "links": 93,
+      "links": 102,
       "posts": 20,
       "error": ""
     },
@@ -54,13 +54,6 @@
       "links": 100,
       "posts": 20,
       "error": ""
-    },
-    {
-      "channel": "Hope_Net",
-      "ok": false,
-      "links": 0,
-      "posts": 0,
-      "error": "no config links in the preview"
     },
     {
       "channel": "An0nymousTeam",
@@ -268,7 +261,7 @@
     {
       "channel": "ManVPN",
       "ok": true,
-      "links": 22,
+      "links": 20,
       "posts": 20,
       "error": ""
     },
@@ -282,21 +275,21 @@
     {
       "channel": "filembad",
       "ok": true,
-      "links": 69,
+      "links": 86,
       "posts": 20,
       "error": ""
     },
     {
       "channel": "canfingV2rayNG",
       "ok": true,
-      "links": 44,
-      "posts": 19,
+      "links": 37,
+      "posts": 18,
       "error": ""
     },
     {
       "channel": "v2rayNG_Matsuri",
       "ok": true,
-      "links": 90,
+      "links": 98,
       "posts": 20,
       "error": ""
     },
@@ -346,7 +339,7 @@
       "channel": "abc_configs",
       "ok": false,
       "links": 0,
-      "posts": 2,
+      "posts": 0,
       "error": "no config links in the preview"
     },
     {

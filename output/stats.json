@@ -2,13 +2,13 @@
   "tested": 50047,
   "available": 55980,
   "working": 200,
-  "updated_at": "2026-12-15T15:56:03Z",
+  "updated_at": "2026-12-16T07:37:47Z",
   "all_configs": {
-    "tested": 5390,
-    "candidates": 5390,
-    "working": 1647,
-    "written": 1647,
-    "kept_from_previous": 1463,
+    "tested": 5186,
+    "candidates": 5186,
+    "working": 1662,
+    "written": 1662,
+    "kept_from_previous": 1411,
     "telegram_channels": [
       "vlessconfig",
       "ConfigV2rayNG",
@@ -17,7 +17,6 @@
       "V2ray_Alpha",
       "tv2rayrr",
       "fastkanfig",
-      "Hope_Net",
       "An0nymousTeam",
       "v2Source",
       "proxy_mtm",
@@ -57,11 +56,11 @@
     ]
   },
   "preferred_secure": {
-    "tested": 4640,
-    "candidates": 4640,
-    "working": 960,
+    "tested": 4413,
+    "candidates": 4413,
+    "working": 964,
     "written": 200,
-    "kept_from_previous": 177,
+    "kept_from_previous": 190,
     "preferred_countries": [],
     "telegram_channels": [
       "vlessconfig",
@@ -71,7 +70,6 @@
       "V2ray_Alpha",
       "tv2rayrr",
       "fastkanfig",
-      "Hope_Net",
       "An0nymousTeam",
       "v2Source",
       "proxy_mtm",
@@ -112,12 +110,12 @@
   },
   "flclash": {
     "source": "all_configs.txt",
-    "input": 1647,
-    "written": 532,
-    "duplicates": 1092,
-    "unsupported": 23,
+    "input": 1662,
+    "written": 603,
+    "duplicates": 1043,
+    "unsupported": 16,
     "skipped_reasons": {
-      "unsupported transport 'xhttp'": 23
+      "unsupported transport 'xhttp'": 16
     },
     "auto_group": 60,
     "telegram_channels": [
@@ -128,7 +126,6 @@
       "V2ray_Alpha",
       "tv2rayrr",
       "fastkanfig",
-      "Hope_Net",
       "An0nymousTeam",
       "v2Source",
       "proxy_mtm",
