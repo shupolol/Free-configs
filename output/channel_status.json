@@ -1,16 +1,16 @@
 {
-  "checked_at": "2026-12-16T14:22:27Z",
+  "checked_at": "2026-12-16T18:19:32Z",
   "total": 54,
   "working": 43,
   "broken": 11,
   "unchecked": [],
-  "elapsed_seconds": 7.5,
+  "elapsed_seconds": 6.9,
   "channels": [
     {
       "channel": "vlessconfig",
       "ok": true,
-      "links": 12,
-      "posts": 24,
+      "links": 16,
+      "posts": 21,
       "error": ""
     },
     {
@@ -30,14 +30,14 @@
     {
       "channel": "oneclickvpnkeys",
       "ok": true,
-      "links": 108,
+      "links": 98,
       "posts": 19,
       "error": ""
     },
     {
       "channel": "V2ray_Alpha",
       "ok": true,
-      "links": 102,
+      "links": 89,
       "posts": 20,
       "error": ""
     },
@@ -51,7 +51,7 @@
     {
       "channel": "fastkanfig",
       "ok": true,
-      "links": 100,
+      "links": 120,
       "posts": 20,
       "error": ""
     },
@@ -86,8 +86,8 @@
     {
       "channel": "OutlineReleasedKey",
       "ok": true,
-      "links": 36,
-      "posts": 17,
+      "links": 39,
+      "posts": 18,
       "error": ""
     },
     {
@@ -143,7 +143,7 @@
       "channel": "ELiV2RAY",
       "ok": true,
       "links": 10,
-      "posts": 24,
+      "posts": 25,
       "error": ""
     },
     {
@@ -170,8 +170,8 @@
     {
       "channel": "DirectVPN",
       "ok": true,
-      "links": 12,
-      "posts": 24,
+      "links": 16,
+      "posts": 21,
       "error": ""
     },
     {
@@ -247,7 +247,7 @@
     {
       "channel": "v2rayng_fast",
       "ok": true,
-      "links": 10,
+      "links": 15,
       "posts": 15,
       "error": ""
     },
@@ -275,7 +275,7 @@
     {
       "channel": "filembad",
       "ok": true,
-      "links": 92,
+      "links": 95,
       "posts": 20,
       "error": ""
     },
@@ -325,7 +325,7 @@
       "channel": "shadowproxy66",
       "ok": false,
       "links": 0,
-      "posts": 16,
+      "posts": 13,
       "error": "no config links in the preview"
     },
     {
@@ -360,7 +360,7 @@
       "channel": "blackRay",
       "ok": false,
       "links": 0,
-      "posts": 21,
+      "posts": 18,
       "error": "no config links in the preview"
     },
     {
