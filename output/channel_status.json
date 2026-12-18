@@ -1,10 +1,10 @@
 {
-  "checked_at": "2026-12-17T22:26:22Z",
+  "checked_at": "2026-12-18T01:42:47Z",
   "total": 54,
   "working": 43,
   "broken": 11,
   "unchecked": [],
-  "elapsed_seconds": 2.5,
+  "elapsed_seconds": 3.1,
   "channels": [
     {
       "channel": "vlessconfig",
@@ -128,7 +128,7 @@
     {
       "channel": "v2ray_free_conf",
       "ok": true,
-      "links": 18,
+      "links": 20,
       "posts": 20,
       "error": ""
     },
@@ -275,7 +275,7 @@
     {
       "channel": "filembad",
       "ok": true,
-      "links": 76,
+      "links": 82,
       "posts": 20,
       "error": ""
     },
