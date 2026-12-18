@@ -1,10 +1,10 @@
 {
-  "checked_at": "2026-12-18T09:34:33Z",
+  "checked_at": "2026-12-18T14:20:40Z",
   "total": 54,
   "working": 43,
   "broken": 11,
   "unchecked": [],
-  "elapsed_seconds": 5.9,
+  "elapsed_seconds": 9.7,
   "channels": [
     {
       "channel": "vlessconfig",
@@ -30,14 +30,14 @@
     {
       "channel": "oneclickvpnkeys",
       "ok": true,
-      "links": 109,
+      "links": 84,
       "posts": 18,
       "error": ""
     },
     {
       "channel": "V2ray_Alpha",
       "ok": true,
-      "links": 94,
+      "links": 95,
       "posts": 20,
       "error": ""
     },
@@ -72,7 +72,7 @@
     {
       "channel": "proxy_mtm",
       "ok": true,
-      "links": 235,
+      "links": 285,
       "posts": 19,
       "error": ""
     },
@@ -128,7 +128,7 @@
     {
       "channel": "v2ray_free_conf",
       "ok": true,
-      "links": 20,
+      "links": 19,
       "posts": 20,
       "error": ""
     },
@@ -261,7 +261,7 @@
     {
       "channel": "ManVPN",
       "ok": true,
-      "links": 18,
+      "links": 20,
       "posts": 20,
       "error": ""
     },
@@ -275,7 +275,7 @@
     {
       "channel": "filembad",
       "ok": true,
-      "links": 102,
+      "links": 90,
       "posts": 20,
       "error": ""
     },
@@ -289,7 +289,7 @@
     {
       "channel": "v2rayNG_Matsuri",
       "ok": true,
-      "links": 96,
+      "links": 92,
       "posts": 20,
       "error": ""
     },
@@ -325,7 +325,7 @@
       "channel": "shadowproxy66",
       "ok": false,
       "links": 0,
-      "posts": 13,
+      "posts": 12,
       "error": "no config links in the preview"
     },
     {
@@ -360,7 +360,7 @@
       "channel": "blackRay",
       "ok": false,
       "links": 0,
-      "posts": 17,
+      "posts": 16,
       "error": "no config links in the preview"
     },
     {
