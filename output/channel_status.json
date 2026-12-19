@@ -1,10 +1,10 @@
 {
-  "checked_at": "2026-12-19T20:31:06Z",
+  "checked_at": "2026-12-19T23:27:03Z",
   "total": 54,
   "working": 43,
   "broken": 11,
   "unchecked": [],
-  "elapsed_seconds": 4.2,
+  "elapsed_seconds": 4.1,
   "channels": [
     {
       "channel": "vlessconfig",
@@ -261,7 +261,7 @@
     {
       "channel": "ManVPN",
       "ok": true,
-      "links": 22,
+      "links": 20,
       "posts": 20,
       "error": ""
     },
@@ -275,7 +275,7 @@
     {
       "channel": "filembad",
       "ok": true,
-      "links": 94,
+      "links": 88,
       "posts": 20,
       "error": ""
     },
@@ -296,14 +296,14 @@
     {
       "channel": "v2ray_configs_pool",
       "ok": true,
-      "links": 150,
-      "posts": 14,
+      "links": 88,
+      "posts": 8,
       "error": ""
     },
     {
       "channel": "v2rayNG_Matsuri",
       "ok": true,
-      "links": 71,
+      "links": 66,
       "posts": 20,
       "error": ""
     },
@@ -360,7 +360,7 @@
       "channel": "blackRay",
       "ok": false,
       "links": 0,
-      "posts": 16,
+      "posts": 15,
       "error": "no config links in the preview"
     },
     {
