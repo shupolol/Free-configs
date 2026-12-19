@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-19T09:12:15Z",
+  "updated_at": "2026-12-19T13:15:53Z",
   "repo": "mahsanet/MahsaFreeConfig",
   "files_read": 35,
   "links": 144,
   "readable": 147,
-  "xray_configs": 127,
+  "xray_configs": 126,
   "skipped": {
     "app/sub.txt": "no share links (encrypted or not a share-link file)",
     "app/wireguard.txt": "no share links (encrypted or not a share-link file)"
