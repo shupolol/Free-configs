@@ -1,10 +1,10 @@
 {
-  "checked_at": "2026-12-19T01:48:14Z",
+  "checked_at": "2026-12-19T07:14:57Z",
   "total": 54,
   "working": 43,
   "broken": 11,
   "unchecked": [],
-  "elapsed_seconds": 4.4,
+  "elapsed_seconds": 6.6,
   "channels": [
     {
       "channel": "vlessconfig",
@@ -16,8 +16,8 @@
     {
       "channel": "ConfigV2rayNG",
       "ok": true,
-      "links": 213,
-      "posts": 21,
+      "links": 182,
+      "posts": 22,
       "error": ""
     },
     {
@@ -30,8 +30,8 @@
     {
       "channel": "oneclickvpnkeys",
       "ok": true,
-      "links": 109,
-      "posts": 19,
+      "links": 110,
+      "posts": 17,
       "error": ""
     },
     {
@@ -73,7 +73,7 @@
       "channel": "proxy_mtm",
       "ok": true,
       "links": 317,
-      "posts": 19,
+      "posts": 20,
       "error": ""
     },
     {
@@ -128,7 +128,7 @@
     {
       "channel": "v2ray_free_conf",
       "ok": true,
-      "links": 20,
+      "links": 19,
       "posts": 20,
       "error": ""
     },
@@ -275,7 +275,7 @@
     {
       "channel": "filembad",
       "ok": true,
-      "links": 89,
+      "links": 90,
       "posts": 20,
       "error": ""
     },
@@ -303,7 +303,7 @@
     {
       "channel": "v2rayNG_Matsuri",
       "ok": true,
-      "links": 81,
+      "links": 79,
       "posts": 20,
       "error": ""
     },
@@ -360,7 +360,7 @@
       "channel": "blackRay",
       "ok": false,
       "links": 0,
-      "posts": 16,
+      "posts": 15,
       "error": "no config links in the preview"
     },
     {
