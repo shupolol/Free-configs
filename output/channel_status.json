@@ -1,10 +1,10 @@
 {
-  "checked_at": "2026-12-20T09:21:30Z",
+  "checked_at": "2026-12-20T14:47:17Z",
   "total": 54,
   "working": 43,
   "broken": 11,
   "unchecked": [],
-  "elapsed_seconds": 4.6,
+  "elapsed_seconds": 6.7,
   "channels": [
     {
       "channel": "vlessconfig",
@@ -30,14 +30,14 @@
     {
       "channel": "oneclickvpnkeys",
       "ok": true,
-      "links": 110,
+      "links": 99,
       "posts": 16,
       "error": ""
     },
     {
       "channel": "V2ray_Alpha",
       "ok": true,
-      "links": 97,
+      "links": 98,
       "posts": 20,
       "error": ""
     },
@@ -72,7 +72,7 @@
     {
       "channel": "proxy_mtm",
       "ok": true,
-      "links": 347,
+      "links": 352,
       "posts": 20,
       "error": ""
     },
@@ -128,7 +128,7 @@
     {
       "channel": "v2ray_free_conf",
       "ok": true,
-      "links": 20,
+      "links": 19,
       "posts": 20,
       "error": ""
     },
@@ -261,7 +261,7 @@
     {
       "channel": "ManVPN",
       "ok": true,
-      "links": 18,
+      "links": 20,
       "posts": 20,
       "error": ""
     },
@@ -275,15 +275,15 @@
     {
       "channel": "filembad",
       "ok": true,
-      "links": 102,
+      "links": 87,
       "posts": 20,
       "error": ""
     },
     {
       "channel": "canfingV2rayNG",
       "ok": true,
-      "links": 28,
-      "posts": 21,
+      "links": 20,
+      "posts": 23,
       "error": ""
     },
     {
