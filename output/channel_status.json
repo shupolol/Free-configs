@@ -1,16 +1,16 @@
 {
-  "checked_at": "2026-12-20T14:47:17Z",
+  "checked_at": "2026-12-20T18:58:24Z",
   "total": 54,
   "working": 43,
   "broken": 11,
   "unchecked": [],
-  "elapsed_seconds": 6.7,
+  "elapsed_seconds": 5.8,
   "channels": [
     {
       "channel": "vlessconfig",
       "ok": true,
-      "links": 12,
-      "posts": 23,
+      "links": 16,
+      "posts": 21,
       "error": ""
     },
     {
@@ -23,7 +23,7 @@
     {
       "channel": "orange_vpns",
       "ok": true,
-      "links": 91,
+      "links": 99,
       "posts": 20,
       "error": ""
     },
@@ -37,7 +37,7 @@
     {
       "channel": "V2ray_Alpha",
       "ok": true,
-      "links": 98,
+      "links": 102,
       "posts": 20,
       "error": ""
     },
@@ -72,8 +72,8 @@
     {
       "channel": "proxy_mtm",
       "ok": true,
-      "links": 352,
-      "posts": 20,
+      "links": 328,
+      "posts": 19,
       "error": ""
     },
     {
@@ -170,8 +170,8 @@
     {
       "channel": "DirectVPN",
       "ok": true,
-      "links": 12,
-      "posts": 23,
+      "links": 16,
+      "posts": 21,
       "error": ""
     },
     {
@@ -247,7 +247,7 @@
     {
       "channel": "v2rayng_fast",
       "ok": true,
-      "links": 20,
+      "links": 15,
       "posts": 20,
       "error": ""
     },
@@ -275,14 +275,14 @@
     {
       "channel": "filembad",
       "ok": true,
-      "links": 87,
+      "links": 108,
       "posts": 20,
       "error": ""
     },
     {
       "channel": "canfingV2rayNG",
       "ok": true,
-      "links": 20,
+      "links": 25,
       "posts": 23,
       "error": ""
     },
@@ -360,7 +360,7 @@
       "channel": "blackRay",
       "ok": false,
       "links": 0,
-      "posts": 14,
+      "posts": 13,
       "error": "no config links in the preview"
     },
     {
