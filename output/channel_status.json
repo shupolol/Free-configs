@@ -1,16 +1,16 @@
 {
-  "checked_at": "2026-12-20T08:23:38Z",
+  "checked_at": "2026-12-20T09:21:30Z",
   "total": 54,
   "working": 43,
   "broken": 11,
   "unchecked": [],
-  "elapsed_seconds": 6.8,
+  "elapsed_seconds": 4.6,
   "channels": [
     {
       "channel": "vlessconfig",
       "ok": true,
-      "links": 14,
-      "posts": 22,
+      "links": 12,
+      "posts": 23,
       "error": ""
     },
     {
@@ -31,7 +31,7 @@
       "channel": "oneclickvpnkeys",
       "ok": true,
       "links": 110,
-      "posts": 17,
+      "posts": 16,
       "error": ""
     },
     {
@@ -86,7 +86,7 @@
     {
       "channel": "OutlineReleasedKey",
       "ok": true,
-      "links": 43,
+      "links": 44,
       "posts": 18,
       "error": ""
     },
@@ -128,7 +128,7 @@
     {
       "channel": "v2ray_free_conf",
       "ok": true,
-      "links": 19,
+      "links": 20,
       "posts": 20,
       "error": ""
     },
@@ -170,8 +170,8 @@
     {
       "channel": "DirectVPN",
       "ok": true,
-      "links": 14,
-      "posts": 22,
+      "links": 12,
+      "posts": 23,
       "error": ""
     },
     {
@@ -261,7 +261,7 @@
     {
       "channel": "ManVPN",
       "ok": true,
-      "links": 20,
+      "links": 18,
       "posts": 20,
       "error": ""
     },
@@ -275,7 +275,7 @@
     {
       "channel": "filembad",
       "ok": true,
-      "links": 98,
+      "links": 102,
       "posts": 20,
       "error": ""
     },
