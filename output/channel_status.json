@@ -1,10 +1,10 @@
 {
-  "checked_at": "2026-12-20T22:08:45Z",
+  "checked_at": "2026-12-21T01:17:54Z",
   "total": 54,
   "working": 43,
   "broken": 11,
   "unchecked": [],
-  "elapsed_seconds": 3.2,
+  "elapsed_seconds": 4.5,
   "channels": [
     {
       "channel": "vlessconfig",
@@ -128,7 +128,7 @@
     {
       "channel": "v2ray_free_conf",
       "ok": true,
-      "links": 18,
+      "links": 20,
       "posts": 20,
       "error": ""
     },
@@ -275,7 +275,7 @@
     {
       "channel": "filembad",
       "ok": true,
-      "links": 66,
+      "links": 82,
       "posts": 20,
       "error": ""
     },
@@ -360,7 +360,7 @@
       "channel": "blackRay",
       "ok": false,
       "links": 0,
-      "posts": 14,
+      "posts": 15,
       "error": "no config links in the preview"
     },
     {
