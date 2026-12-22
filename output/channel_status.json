@@ -1,15 +1,15 @@
 {
-  "checked_at": "2026-12-22T04:08:19Z",
+  "checked_at": "2026-12-22T10:11:57Z",
   "total": 54,
   "working": 43,
   "broken": 11,
   "unchecked": [],
-  "elapsed_seconds": 2.9,
+  "elapsed_seconds": 4.6,
   "channels": [
     {
       "channel": "vlessconfig",
       "ok": true,
-      "links": 14,
+      "links": 12,
       "posts": 23,
       "error": ""
     },
@@ -23,15 +23,15 @@
     {
       "channel": "orange_vpns",
       "ok": true,
-      "links": 107,
+      "links": 109,
       "posts": 20,
       "error": ""
     },
     {
       "channel": "oneclickvpnkeys",
       "ok": true,
-      "links": 121,
-      "posts": 17,
+      "links": 105,
+      "posts": 15,
       "error": ""
     },
     {
@@ -170,7 +170,7 @@
     {
       "channel": "DirectVPN",
       "ok": true,
-      "links": 14,
+      "links": 12,
       "posts": 23,
       "error": ""
     },
@@ -275,7 +275,7 @@
     {
       "channel": "filembad",
       "ok": true,
-      "links": 91,
+      "links": 114,
       "posts": 20,
       "error": ""
     },
@@ -311,7 +311,7 @@
       "channel": "ProxyMtpVPN",
       "ok": false,
       "links": 0,
-      "posts": 20,
+      "posts": 21,
       "error": "no config links in the preview"
     },
     {
@@ -381,7 +381,7 @@
       "channel": "XpnTeam",
       "ok": false,
       "links": 0,
-      "posts": 29,
+      "posts": 28,
       "error": "no config links in the preview"
     }
   ]
