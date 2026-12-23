@@ -1,23 +1,23 @@
 {
-  "checked_at": "2026-12-22T11:39:58Z",
+  "checked_at": "2026-12-23T09:57:46Z",
   "total": 54,
   "working": 43,
   "broken": 11,
   "unchecked": [],
-  "elapsed_seconds": 3.4,
+  "elapsed_seconds": 3.7,
   "channels": [
     {
       "channel": "vlessconfig",
       "ok": true,
       "links": 12,
-      "posts": 23,
+      "posts": 22,
       "error": ""
     },
     {
       "channel": "ConfigV2rayNG",
       "ok": true,
-      "links": 181,
-      "posts": 20,
+      "links": 168,
+      "posts": 19,
       "error": ""
     },
     {
@@ -30,14 +30,14 @@
     {
       "channel": "oneclickvpnkeys",
       "ok": true,
-      "links": 95,
-      "posts": 15,
+      "links": 70,
+      "posts": 12,
       "error": ""
     },
     {
       "channel": "V2ray_Alpha",
       "ok": true,
-      "links": 100,
+      "links": 99,
       "posts": 20,
       "error": ""
     },
@@ -72,8 +72,8 @@
     {
       "channel": "proxy_mtm",
       "ok": true,
-      "links": 271,
-      "posts": 20,
+      "links": 223,
+      "posts": 19,
       "error": ""
     },
     {
@@ -86,8 +86,8 @@
     {
       "channel": "OutlineReleasedKey",
       "ok": true,
-      "links": 42,
-      "posts": 18,
+      "links": 40,
+      "posts": 17,
       "error": ""
     },
     {
@@ -107,7 +107,7 @@
     {
       "channel": "ISVvpn",
       "ok": true,
-      "links": 6,
+      "links": 3,
       "posts": 20,
       "error": ""
     },
@@ -171,7 +171,7 @@
       "channel": "DirectVPN",
       "ok": true,
       "links": 12,
-      "posts": 23,
+      "posts": 22,
       "error": ""
     },
     {
@@ -247,8 +247,8 @@
     {
       "channel": "v2rayng_fast",
       "ok": true,
-      "links": 26,
-      "posts": 24,
+      "links": 18,
+      "posts": 16,
       "error": ""
     },
     {
@@ -261,7 +261,7 @@
     {
       "channel": "ManVPN",
       "ok": true,
-      "links": 20,
+      "links": 22,
       "posts": 20,
       "error": ""
     },
@@ -275,14 +275,14 @@
     {
       "channel": "filembad",
       "ok": true,
-      "links": 113,
+      "links": 102,
       "posts": 20,
       "error": ""
     },
     {
       "channel": "canfingV2rayNG",
       "ok": true,
-      "links": 26,
+      "links": 14,
       "posts": 21,
       "error": ""
     },
@@ -303,7 +303,7 @@
     {
       "channel": "v2rayNG_Matsuri",
       "ok": true,
-      "links": 79,
+      "links": 89,
       "posts": 21,
       "error": ""
     },
@@ -311,7 +311,7 @@
       "channel": "ProxyMtpVPN",
       "ok": false,
       "links": 0,
-      "posts": 21,
+      "posts": 24,
       "error": "no config links in the preview"
     },
     {
@@ -325,7 +325,7 @@
       "channel": "shadowproxy66",
       "ok": false,
       "links": 0,
-      "posts": 16,
+      "posts": 15,
       "error": "no config links in the preview"
     },
     {
@@ -374,14 +374,14 @@
       "channel": "NetMeli9",
       "ok": false,
       "links": 0,
-      "posts": 22,
+      "posts": 21,
       "error": "no config links in the preview"
     },
     {
       "channel": "XpnTeam",
       "ok": false,
       "links": 0,
-      "posts": 28,
+      "posts": 29,
       "error": "no config links in the preview"
     }
   ]
