@@ -16,7 +16,6 @@ vpnaloo
 OutlineReleasedKey
 configfa
 v2raybaz
-ISVvpn
 V2rayNG_Outlinee
 FreeV2rays
 v2ray_free_conf
