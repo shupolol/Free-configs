@@ -1,10 +1,10 @@
 {
-  "checked_at": "2026-12-25T10:30:21Z",
+  "checked_at": "2026-12-26T09:57:07Z",
   "total": 53,
   "working": 42,
   "broken": 11,
   "unchecked": [],
-  "elapsed_seconds": 4.4,
+  "elapsed_seconds": 3.5,
   "channels": [
     {
       "channel": "vlessconfig",
@@ -16,28 +16,28 @@
     {
       "channel": "ConfigV2rayNG",
       "ok": true,
-      "links": 177,
-      "posts": 19,
+      "links": 181,
+      "posts": 21,
       "error": ""
     },
     {
       "channel": "orange_vpns",
       "ok": true,
-      "links": 98,
+      "links": 92,
       "posts": 20,
       "error": ""
     },
     {
       "channel": "oneclickvpnkeys",
       "ok": true,
-      "links": 105,
-      "posts": 19,
+      "links": 82,
+      "posts": 17,
       "error": ""
     },
     {
       "channel": "V2ray_Alpha",
       "ok": true,
-      "links": 100,
+      "links": 97,
       "posts": 19,
       "error": ""
     },
@@ -72,7 +72,7 @@
     {
       "channel": "proxy_mtm",
       "ok": true,
-      "links": 117,
+      "links": 92,
       "posts": 20,
       "error": ""
     },
@@ -86,8 +86,8 @@
     {
       "channel": "OutlineReleasedKey",
       "ok": true,
-      "links": 40,
-      "posts": 17,
+      "links": 41,
+      "posts": 18,
       "error": ""
     },
     {
@@ -192,7 +192,7 @@
       "channel": "DarkVPNpro",
       "ok": true,
       "links": 10,
-      "posts": 18,
+      "posts": 19,
       "error": ""
     },
     {
@@ -241,7 +241,7 @@
       "channel": "v2rayng_fast",
       "ok": true,
       "links": 15,
-      "posts": 25,
+      "posts": 22,
       "error": ""
     },
     {
@@ -268,14 +268,14 @@
     {
       "channel": "filembad",
       "ok": true,
-      "links": 90,
+      "links": 100,
       "posts": 20,
       "error": ""
     },
     {
       "channel": "canfingV2rayNG",
       "ok": true,
-      "links": 21,
+      "links": 27,
       "posts": 21,
       "error": ""
     },
@@ -296,7 +296,7 @@
     {
       "channel": "v2rayNG_Matsuri",
       "ok": true,
-      "links": 67,
+      "links": 77,
       "posts": 20,
       "error": ""
     },
@@ -304,7 +304,7 @@
       "channel": "ProxyMtpVPN",
       "ok": false,
       "links": 0,
-      "posts": 24,
+      "posts": 23,
       "error": "no config links in the preview"
     },
     {
@@ -318,7 +318,7 @@
       "channel": "shadowproxy66",
       "ok": false,
       "links": 0,
-      "posts": 9,
+      "posts": 8,
       "error": "no config links in the preview"
     },
     {
