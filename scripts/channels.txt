@@ -39,7 +39,6 @@ v2ray_fre
 ManVPN
 v2ray24
 filembad
-canfingV2rayNG
 V2ray_Configs
 v2ray_configs_pool
 v2rayNG_Matsuri
