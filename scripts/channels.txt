@@ -6,7 +6,6 @@ vlessconfig
 ConfigV2rayNG
 orange_vpns
 oneclickvpnkeys
-V2ray_Alpha
 tv2rayrr
 fastkanfig
 An0nymousTeam
@@ -42,3 +41,4 @@ filembad
 V2ray_Configs
 v2ray_configs_pool
 v2rayNG_Matsuri
+canfingV2rayNG
